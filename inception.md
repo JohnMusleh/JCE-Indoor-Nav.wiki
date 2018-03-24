@@ -3,7 +3,7 @@
 our first step is to characterize the system based on the customer's description, after that we are planning on dividing the project into manageable steps that helps us in insuring the success of the project, including making a ZFP,MVP,and a working prototype before choosing the final product. 
 
 # product distribution 
-in the beginning we will be using google's Firebase server in order to distribute a working copy of the product, then we'll expand into using a dedicated android and IOS app to distribute the product. an advertisement may be placed on the college website in order to guide people to our product.
+in the beginning we will be using google's Firebase server in order to distribute a working copy of the product, then we'll expand into using a dedicated android and IOS app to help in distribution. an advertisement may be placed on the college website in order to guide people to our product.
 
 # code sharing 
 the code will be shared among team members using Git and Github, which will provide a version manager that will help in organizing project development
