@@ -15,3 +15,11 @@ An organization called [Israeli Hope](https://www.israeli-hope.gov.il/), their g
 
 # Team communication
 The team has its own whatsapp group and will soon create a gitter chat for easier communication
+
+# Team values
+## responsibility 
+everyone will try his/her best to finish what needs to be done, as not to overburden the other members.
+## respect 
+everyone knows that other's have their own circumstances, and will consider those circumstances before making a decision.
+## communication
+proper communication is vital to the success of the project, because it is what allows ideas to come to the real world. 
