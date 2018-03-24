@@ -1,0 +1,15 @@
+# Development plan
+our first step is to characterize the system based on the customer's description, after that we are planning on dividing the project into manageable steps that helps us in insuring the success of the project, including making a ZFP,MVP,and a working prototype before choosing the final product. 
+
+# Risk Management
+there a variety of risks that may occur in the project for example: Misunderstanding or a change of the customer requirements, OS compatibility issues, and underestimating the product's size.
+
+in order to overcome these risks we will ensure proper and mutual understanding of the project and it's requirements.
+
+# product distribution 
+in the beginning we will be using google's Firebase server in order to distribute a working copy of the product, then we'll expand into using a dedicated android and IOS app, to distribute the product. an advertisement may be placed on the college website in order to guide people to our product.
+
+# code sharing 
+the code will be shared among team members using Git and Github, which will provide a version manager that will help in organizing project development
+
+   
