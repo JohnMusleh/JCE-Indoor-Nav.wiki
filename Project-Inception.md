@@ -1,6 +1,6 @@
 #Risk Management
 
-| Tables        | Are           | Cool  |
+| Risk | Severity | Response  |
 | ------------- |:-------------:| -----:|
 |   |    |  |
 |   |    |  |
