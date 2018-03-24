@@ -29,6 +29,8 @@ in order to overcome these risks we will ensure proper and mutual understanding 
 | Risk | Severity | Response  |
 | ------------- |:-------------:| -----:|
 |  Lack of knowledge | HIGH   | Research and study Google Maps API, request help when needed  |
+|  Inaccuracies in the GPS system   | HIGH   | Ability to reset/calibrate location service  |
+|  Difficulty knowing current floor  |  MEDIUM | Manual floor selection |
 |   |    |  |
 |   |    |  |
 
