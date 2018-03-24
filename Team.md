@@ -7,8 +7,9 @@
 6. [wisamsalame1](https://github.com/wisamsalame1)
 
 # Team Variance
-The team consists of one female and five males, two members are Italian origin.
-Each member comes from a different background and has different experiences.
+The team consists of one female and five males, two members are of Italian origin.
+Each member comes from a different background and has different experiences and values, but with a good level of compatibility between each other. 
+
 
 # Project Costumer
 An organization called [Israeli Hope](https://www.israeli-hope.gov.il/), their goal is to help new foreign students coming to study in Israel
@@ -23,3 +24,5 @@ everyone will try his/her best to finish what needs to be done, as not to overbu
 everyone knows that other's have their own circumstances, and will consider those circumstances before making a decision.
 ## communication
 proper communication is vital to the success of the project, because it is what allows ideas to come to the real world. 
+## selflessness 
+no one will force his ideas on others, but will instead present them while considering other's opinions and ideas.
