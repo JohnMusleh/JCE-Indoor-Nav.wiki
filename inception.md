@@ -38,4 +38,5 @@ in order to overcome these risks we will ensure proper and mutual understanding 
 VS Code with Angular framework.
 
 # Use Case Diagram
-TBA after meeting customer
+TBA after meeting customer.
+we'll be implementing google's API for indoor navigation in our project.
