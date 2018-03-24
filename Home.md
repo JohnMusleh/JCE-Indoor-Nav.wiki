@@ -1,1 +1,1 @@
-Welcome to the project-template wiki!
+Welcome to the JCE-Indoor-Nav wiki!
