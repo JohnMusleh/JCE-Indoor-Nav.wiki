@@ -31,6 +31,8 @@ in order to overcome these risks we will ensure proper and mutual understanding 
 |  Lack of knowledge | HIGH   | Research and study Google Maps API, request help when needed  |
 |  Inaccuracies in the GPS system   | HIGH   | Ability to reset/calibrate location service  |
 |  Difficulty knowing current floor  |  MEDIUM | Manual floor selection |
+| Users not using our product after installation | HIGH    | Simple, intuitive, and fast GUI designed for the user |
+|  Project too complex | HIGH    | choosing a proper future-proof plan for the project    |
 
 
 # Tools
