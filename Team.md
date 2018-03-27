@@ -18,10 +18,10 @@ The team has its own whatsapp group and will soon create a gitter chat for easie
 
 # Team values
 ## responsibility 
-everyone will try his/her best to finish what needs to be done, as not to overburden the other members.
-## respect 
-everyone knows that other's have their own circumstances, and will consider those circumstances before making a decision.
-## communication
-proper communication is vital to the success of the project, because it is what allows ideas to come to the real world. 
-## selflessness 
-no one will force his ideas on others, but will instead present them while considering other's opinions and ideas.
+Everyone will try his/her best to finish what needs to be done, as not to overburden the other members.
+## Respect 
+Everyone knows that other's have their own circumstances, and will consider those circumstances before making a decision.
+## Communication
+Proper communication is vital to the success of the project, because it is what allows ideas to come to the real world. 
+## Selflessness 
+No one will force his ideas on others, but will instead present them while considering other's opinions and ideas.
