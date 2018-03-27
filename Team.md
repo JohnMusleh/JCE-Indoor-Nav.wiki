@@ -4,10 +4,9 @@
 3. [carlosb6](https://github.com/carlosb6)
 4. [antoniob6](https://github.com/antoniob6)
 5. [Mu-Ibr](https://github.com/Mu-Ibr)
-6. [wisamsalame1](https://github.com/wisamsalame1)
 
 # Team Variance
-The team consists of one female and five males, two members are of Italian origin.
+The team consists of one female and four males, two members are of Italian origin.
 Each member comes from a different background and has different experiences and values, but with a good level of compatibility between each other. 
 
 
