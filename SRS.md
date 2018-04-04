@@ -1,18 +1,18 @@
-#Introduction
-##Goal
+# Introduction
+## Goal
 Our goal is to help new visitors navigate through the college campus
 
-##Use Cases
+## Use Cases
 Actor & Stakeholer Table
 Main Use-case Diagram
 UC1
 UC2
 
-##User Stories
+## User Stories
 
-##Other / Non-functioanl Requirements
+## Other / Non-functioanl Requirements
 Environmental Requirements
 Hardware Requirements
 Additional Requirements
 
-##User Interface Prototype
+## User Interface Prototype
