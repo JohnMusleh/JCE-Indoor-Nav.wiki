@@ -1,6 +1,6 @@
 # Introduction
 ## Goal
-Application goal is to help new visitors navigate through the college campus
+Application goal is to help new visitors navigate through the college campus.
 
 ## Use Cases
 #### Actor & Stakeholer Table
