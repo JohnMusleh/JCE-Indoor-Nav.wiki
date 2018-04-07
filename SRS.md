@@ -25,8 +25,13 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 &nbsp;
 &nbsp;
 # 3.User Stories
-&nbsp;
-&nbsp; 
+|User story| Story| Details  |
+| ------------- |:-------------:| -----:|
+|  US1 | get directions  | as a visitor for the college i need find directions to my destination  |
+| US2| get office list|     as a visitor i need to know what are the offices in the college|
+|US3| get office information| as a visitor i need to to know what can be done in each office|
+|US4| get college map| as a visitor i want to be able to see the map of the college|
+
 # 4. Other / Non-functioanl Requirements
 ## Environmental Requirements
 ## Hardware Requirements
