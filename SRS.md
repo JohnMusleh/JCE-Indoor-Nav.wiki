@@ -5,9 +5,9 @@ This project is for the Azrieli College of Engineering Software Engineering cour
 In this project we address the problem that foreign students studying at Azrieli struggle to find the services they need for their college life, mainly because of the language barrier and also being not familiar with the college campus offices/services.
 In this project 5 Software Engineering students develop a web application that allows users to navigate through the college campus.
 ## 1.3 Glossary
-## 1.4 Overview&nbsp;
-
-
+## 1.4 Overview
+&nbsp;
+&nbsp;
 # 2. Use Cases
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
