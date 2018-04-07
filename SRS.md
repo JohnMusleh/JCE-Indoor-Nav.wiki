@@ -19,6 +19,9 @@ GUI Prototype:
 # 2. Use Cases
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg)
+<img src="https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg">
+
 ### UC1
 ### UC2
 &nbsp;
