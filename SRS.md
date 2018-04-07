@@ -13,11 +13,15 @@ In this project 5 Software Engineering students develop a web application that a
 ## 2.2 Main Use-case Diagram
 ### UC1
 ### UC2
-
+&nbsp;
+&nbsp;
 # 3.User Stories
+&nbsp;
+&nbsp;
 # 4. Other / Non-functioanl Requirements
 ## Environmental Requirements
 ## Hardware Requirements
 ## Additional Requirements
-
+&nbsp;
+&nbsp;
 # 5. User Interface Prototype
