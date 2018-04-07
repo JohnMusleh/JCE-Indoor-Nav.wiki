@@ -9,8 +9,8 @@ In this project 5 Software Engineering students develop a web application that a
 # 2. Use Cases
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
-## UC1
-## UC2
+### UC1
+### UC2
 
 # 3.User Stories
 
