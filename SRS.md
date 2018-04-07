@@ -17,7 +17,18 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 &nbsp;
 &nbsp;
 # 2. Use Cases
-## 2.1 Actor & Stakeholer Table
+## 2.1 Actor & Stakeholder Table
+| actor| description |
+| ------------ |:-------------:|
+| visitor | anyone who wishes to use the program at college |
+|google maps database| provides the map and Navigation service|
+|location database| provides available destinations with description|
+
+| Stakeholder| description |
+| ------------ |:-------------:|
+| college | anyone who wishes to use the program at college |
+|google maps database| provides the map and Navigation service|
+|location database| provides available destinations with description|
 ## 2.2 Main Use-case Diagram
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg)
 ### Navigate to destination use case details:
