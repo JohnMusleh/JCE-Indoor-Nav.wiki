@@ -6,14 +6,14 @@ In this project we address the problem that foreign students studying at Azrieli
 In this project 5 Software Engineering students develop a web application that allows users to navigate through the college campus.
 ## 1.3 Glossary
 ## 1.4 Overview
+<br/>
 # 2. Use Cases
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
 ### UC1
 ### UC2
-
+<br/>
 # 3.User Stories
-
 # 4. Other / Non-functioanl Requirements
 ## Environmental Requirements
 ## Hardware Requirements
