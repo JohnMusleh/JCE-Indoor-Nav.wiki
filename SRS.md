@@ -34,31 +34,18 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 
 |chose language||
 | ------------ |:-------------:|
-
 |Primary Actor:| visitior|
-
 |Scope:| user's phone|
-
 |Level:| user|
-
 |Brief:| user chooses the language that he/she wants to use, while using the program|
-
 |Stakeholders:| the user|
-
 |Post conditions: |the language of the program is changed to the desired language|
-
 |Success Guarantees:|the program restarts with the new language|
-
 |Preconditions:| the user has downloaded the program|
-
 |Triggers:| the user selects the desired language|
-
-|Basic flow:| the user opens the program, chose an option to change the language, sees all the available languages,
-chooses the language that is desired, and confirms the Chosen language.   |
-
+|Basic flow:| the user opens the program, chose an option to change the language, sees all the available languages, chooses the language that is desired, and confirms the Chosen language.   |
 |alternate flow:| there is no alternative flow|
-&nbsp;
-&nbsp;
+
 # 3.User Stories
 |User story| Story| Details  |
 | ------------- |:-------------:| -----:|
