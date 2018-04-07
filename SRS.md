@@ -11,9 +11,9 @@ Navigate to location: Be given a map and a route to follow in order to reach a s
 GUI: Graphical User Interface.
 ## 1.4 Overview
 Use Cases: This section holds the main use case diagram with all the use cases, the 2 main use cases are explained in details.    
-User Stories:    This section holds a table of all the user stories and a small description for each story.
-Requirements:    
-GUI Prototype:  
+User Stories: This section holds a table of all the user stories and a small description for each story.  
+Requirements: This section holds the requirements of the application.  
+GUI Prototype: This section holds a prototype of what the GUI screens looks like.  
 &nbsp;
 &nbsp;
 # 2. Use Cases
