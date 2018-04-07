@@ -10,9 +10,9 @@ Web Application: an application that runs on a website.
 Navigate to location: Be given a map and a route to follow in order to reach a specific location.  
 GUI: Graphical User Interface.
 ## 1.4 Overview
-Use Cases: This section holds the main use case diagram with all the use cases, the 2 main use cases are explained in details.  
-User Stories:  
-Requirements:  
+Use Cases: This section holds the main use case diagram with all the use cases, the 2 main use cases are explained in details.    
+User Stories:    
+Requirements:    
 GUI Prototype:  
 &nbsp;
 &nbsp;
