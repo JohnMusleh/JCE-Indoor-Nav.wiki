@@ -18,12 +18,12 @@ Web Application: an application that runs on a website.
 &nbsp;
 &nbsp;
 # 3.User Stories
-  
-  
+&nbsp;
+&nbsp; 
 # 4. Other / Non-functioanl Requirements
 ## Environmental Requirements
 ## Hardware Requirements
 ## Additional Requirements
-  
-  
+&nbsp;
+&nbsp;
 # 5. User Interface Prototype
