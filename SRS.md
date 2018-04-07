@@ -29,6 +29,7 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 | Description: | The Visitor can navigate to his selected destination on the map. | 
 |  Trigger: | Visitor picks location and selects Navigate   |
 | Pre-conditions: | Visitor picked a location to navigate to, either from the menu or from the search |
+| Post-conditions: | Route is shown on the map |
 ### UC2
 &nbsp;
 &nbsp;
