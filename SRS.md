@@ -23,28 +23,30 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 ### Navigate to destination:
 | Navigate to destination| |
 | ------------ |:-------------:|
-| Main Actor:  | Visitor |
+| Primary Actor:  | Visitor |
 |  Purpose:   | Give visitor instructions to reach his destination.| 
-| Stakeholders: |  Visitor and Google Maps Database| 
+| Level:|Between visitor and Google maps database. |
+| Stakeholders: |  Visitor and Google Maps Database.| 
 | Description: | The Visitor can navigate to his selected destination on the map. | 
-|  Trigger: | Visitor picks location and selects Navigate   |
+|  Triggers: | Visitor picks location and selects Navigate   |
 | Pre-conditions: | Visitor picked a location to navigate to, either from the menu or from the search |
 | Post-conditions: | Route is shown on the map |
+| Basic flow:| User opens application, chooses language, opens location menu, chooses location to navigate to.  
+|Alternative flow:| User opens application, chooses language, opens search screen, search for location and navigates. |
 ### UC2
 
 |chose language||
 | ------------ |:-------------:|
-|Primary Actor:| visitior|
-|Scope:| user's phone|
-|Level:| user|
-|Brief:| user chooses the language that he/she wants to use, while using the program|
-|Stakeholders:| the user|
-|Post conditions: |the language of the program is changed to the desired language|
-|Success Guarantees:|the program restarts with the new language|
-|Preconditions:| the user has downloaded the program|
-|Triggers:| the user selects the desired language|
-|Basic flow:| the user opens the program, chose an option to change the language, sees all the available languages, chooses the language that is desired, and confirms the Chosen language.   |
-|alternate flow:| there is no alternative flow|
+|Primary Actor:| Visitor|
+|Purpose:| Allow Visitor to change application language.|
+|Level:| Between Visitor and application |
+|Stakeholders:| Visitor|
+|Description:| Visitor chooses the desired language while using the program.|
+|Triggers:| User selects the desired language|
+|Post conditions: | Language of the program is changed to the desired language.|
+|Preconditions:| User has application open.|
+|Basic flow:| User opens application, chooses an option to change the language, sees all the available languages, chooses the language that is desired, and confirms the chosen language.   |
+|Alternative flow:| There is no Alternative flow.|
 
 # 3.User Stories
 |User story| Story| Details  |
