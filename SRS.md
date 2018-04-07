@@ -8,14 +8,15 @@ In this project 5 Software Engineering students develop a web application that a
 JCE: Jerusalem College of Engineering.  
 Web Application: an application that runs on a website.
 ## 1.4 Overview
-&nbps;
-&nbps;
+&nbsp;
+&nbsp;
 # 2. Use Cases
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
 ### UC1
 ### UC2
-
+&nbsp;
+&nbsp;
 # 3.User Stories
   
   
