@@ -20,7 +20,7 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg)
-### Navigate to destination:
+### Navigate to destination use case details:
 | Navigate to destination| |
 | ------------ |:-------------:|
 | Primary Actor:  | Visitor |
@@ -33,9 +33,9 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 | Post-conditions: | Route is shown on the map |
 | Basic flow:| User opens application, chooses language, opens location menu, chooses location to navigate to.  
 |Alternative flow:| User opens application, chooses language, opens search screen, search for location and navigates. |
-### UC2
 
-|chose language||
+### Choose Language use case details:
+|Choose language||
 | ------------ |:-------------:|
 |Primary Actor:| Visitor|
 |Purpose:| Allow Visitor to change application language.|
