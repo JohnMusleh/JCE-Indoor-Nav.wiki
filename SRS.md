@@ -56,8 +56,19 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 
 # 4. Other / Non-functioanl Requirements
 ## Environmental Requirements
+1. the user needs to be inside the college borders in order to use the program.
+2. the user needs to open the program manually, link to program is found on college website.
+
 ## Hardware Requirements
+1. a smartphone with web viewing abilities, active internet connection, and a working GPS system.
+2. a sufficient storage space on the phone.
+
 ## Additional Requirements
-&nbsp;
-&nbsp;
+1. access to Google Indoor API.
+2. college's floor plan and permission to use it.
+3. a link to the program needs to be added to the college's website.
+
+## Programming Requirements 
+1. a comfortable user's interface
+
 # 5. User Interface Prototype
