@@ -74,3 +74,7 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 1. a comfortable user's interface
 
 # 5. User Interface Prototype
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/main%20screen.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen1.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen2.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen3.jpg)
