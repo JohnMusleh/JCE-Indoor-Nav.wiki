@@ -7,6 +7,7 @@ In this project 5 Software Engineering students develop a web application that a
 ## 1.3 Glossary
 JCE: Jerusalem College of Engineering.  
 Web Application: an application that runs on a website.
+Navigate to location: Be given a map and a route to follow in order to reach a specific location.  
 ## 1.4 Overview
 &nbsp;
 &nbsp;
