@@ -6,7 +6,7 @@ In this project we address the problem that foreign students studying at Azrieli
 In this project 5 Software Engineering students develop a web application that allows users to navigate through the college campus.
 ## 1.3 Glossary
 JCE: Jerusalem College of Engineering.  
-Web Application: an application that runs on a website.
+Web Application: an application that runs on a website.  
 Navigate to location: Be given a map and a route to follow in order to reach a specific location.  
 ## 1.4 Overview
 &nbsp;
