@@ -20,7 +20,15 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 ## 2.1 Actor & Stakeholer Table
 ## 2.2 Main Use-case Diagram
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg)
-### UC1
+### Navigate to destination:
+| Navigate to destination| |
+| ------------ |:-------------:|
+| Main Actor:  | Visitor |
+|  Purpose:   | Give visitor instructions to reach his destination.| 
+| Stakeholders: |  Visitor and Google Maps Database| 
+| Description: | The Visitor can navigate to his selected destination on the map. | 
+|  Trigger: | Visitor picks location and selects Navigate   |
+| Pre-conditions: | Visitor picked a location to navigate to, either from the menu or from the search |
 ### UC2
 &nbsp;
 &nbsp;
