@@ -30,7 +30,7 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 |google maps database| provides the map and Navigation service|
 |location database| provides available destinations with description|
 ## 2.2 Main Use-case Diagram
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram1.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/UseCaseDiagram.svg)
 ### Navigate to destination use case details:
 | Navigate to destination| |
 | ------------ |:-------------:|
