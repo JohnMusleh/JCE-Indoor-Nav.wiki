@@ -2,8 +2,10 @@
 ## 1.1 Goal
 This project is for the Azrieli JCE Software Engineering course, The goal is to develop an application that gives new students and/or visitors the ability to easily navigate through the college campus and recognize the services provided by the college.
 ## 1.2 Scope
-In this project 5 Software Engineering students develop a web application that allows users to navigate through the college campus.  
-We address the problem that foreign students studying at Azrieli struggle to find the services they need for their college life, mainly because of the language barrier and also not being familiar with the college campus offices/services.  
+In this project 5 Software Engineering students develop a web application that allows users to navigate through the college campus, the application will support 3 different languages, Arabic English and Hebrew.
+We address the problem that foreign students studying at Azrieli struggle to find the services they need for their college life, mainly because of the language barrier and also not being familiar with the college campus offices/services. 
+ 
+In response to the request of dynamic addition and modification of the map, it was decided not to support this feature, if there was extra time we will look into it.
 ## 1.3 Glossary
 JCE: Jerusalem College of Engineering.  
 Web Application: an application that runs on a website.  
@@ -52,11 +54,11 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 |Purpose:| Allow Visitor to change application language.|
 |Level:| Between Visitor and application |
 |Stakeholders:| Visitor|
-|Description:| Visitor chooses the desired language while using the program.|
+|Description:| Visitor chooses the desired language while using the program, the language will be saved for each visitor.|
 |Triggers:| User selects the desired language|
 |Post conditions: | Language of the program is changed to the desired language.|
 |Preconditions:| User has application open.|
-|Basic flow:| User opens application, chooses an option to change the language, sees all the available languages, chooses the language that is desired, and confirms the chosen language.   |
+|Basic flow:| User opens application, chooses an option to change the language, sees all the available languages, chooses the language that is desired, and confirms the chosen language, application saves chosen language.   |
 |Alternative flow:| There is no Alternative flow.|
 
 # 3.User Stories
