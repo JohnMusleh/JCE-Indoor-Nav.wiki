@@ -24,9 +24,7 @@ This SDS document will discuss the risks that could have an effect on this proje
 
 
 ## CRC Cards & Class/Object Diagrams:
-
-<img src='https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards.pdf' width=800>
-
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
 ## Sequence and State Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
