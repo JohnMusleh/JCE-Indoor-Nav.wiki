@@ -14,11 +14,22 @@ This SDS document will discuss the risks that could have an effect on this proje
 
 # Dsign Perspective Using UML
 
+## Class diagram
+
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/ClassDiagram1.svg)
+
 ## Architecture Design Pattern:
 
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/DeploymentDiagram1.svg)
+
+
 ## CRC Cards & Class/Object Diagrams:
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards.pdf)
 
 ## Sequence and State Diagrams:
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/NavigationSequence.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/Choselanguage.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/Statechartdiagram1.svg)
 
 ## Persistence and Data Storage:
 
