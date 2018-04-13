@@ -24,12 +24,13 @@ This SDS document will discuss the risks that could have an effect on this proje
 
 
 ## CRC Cards & Class/Object Diagrams:
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards.pdf)
+
+<img src='https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards.pdf' width=800>
 
 ## Sequence and State Diagrams:
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/NavigationSequence.svg)
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/Choselanguage.svg)
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/Statechartdiagram1.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/StatechartDiagram1.svg)
 
 ## Persistence and Data Storage:
 
