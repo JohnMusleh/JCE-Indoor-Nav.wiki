@@ -1,7 +1,11 @@
 # Main Page 
 
 
-## goals
+## Goals:
+
+This SDS will define the design of the Jce-Indoor-Nav application project. It contains information 
+about the functions and classes that are implemented, as well as the interaction between these classes. Under the design perspective using UML section, diagrams are shown inorder to illustrate these interactions. 
+
 
 ## capabilities 
 
