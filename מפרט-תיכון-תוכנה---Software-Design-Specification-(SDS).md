@@ -4,31 +4,31 @@
 ## Goals:
 
 This SDS will define the design of the Jce-Indoor-Nav application project. It contains information 
-about the functions and classes that are implemented, as well as the interaction between these classes. Under the design perspective using UML section, diagrams are shown inorder to illustrate these interactions. 
+about the functions and classes that are implemented, as well as the interaction between these classes. Under the CRC Cards & Class/Object Diagrams section, diagrams are shown inorder to illustrate these interactions. 
 
 This SDS documents will discuss the risks that could have a positive or negative effect on this project. The Risk Management is discussed under the section Risk Managment and it defines how risks are associated with the Jce-Indoor-Nav application project. The risks will be identified, analyzed, and managed. Additionally, it will explain how risk management activities will be monitored throughout the project's lifecycle, and will provide a Risk Managment Table.
 
 
-## capabilities 
+## Capabilities:
 
 
 
-# design perspective using UML
+# Dsign Perspective Using UML
 
-## architecture design pattern
+## Architecture Design Pattern:
 
 ## CRC Cards & Class/Object Diagrams
 
-## sequence and state diagrams
+## Sequence and State Diagrams:
 
-## Persistence and data storage
-
-
-# non functional requiremnets
+## Persistence and Data Storage:
 
 
-# risk managment
+# Non-functional Requiremnets
 
-# product documentation 
 
-# testing 
+# Risk Managment
+
+# Product Dcumentation 
+
+# Testing 
