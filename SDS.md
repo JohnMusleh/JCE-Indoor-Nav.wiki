@@ -1,6 +1,6 @@
 # Introduction
 This document defines the design of the JCE-Indoor-Nav project. It contains information 
-about the structure of the various components in the project, as well as the interaction between them, various UML diagrams are used in this document in order to provide a full understanding of the system.
+about the structure of the various components in the project, as well as the interaction between them, various UML diagrams are used in this document in order to provide a full understanding of the system.  
 This document also contains a risk management table in order to reduce or avoid risks that can affect the project.
 ## Goals:
 * Show and explain the internal architecture of the application.
