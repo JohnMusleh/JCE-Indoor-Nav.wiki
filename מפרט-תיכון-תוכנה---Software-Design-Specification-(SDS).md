@@ -11,8 +11,6 @@ This SDS documents will discuss the risks that could have a positive or negative
 
 ## Capabilities:
 
-
-
 # Dsign Perspective Using UML
 
 ## Architecture Design Pattern:
@@ -23,9 +21,7 @@ This SDS documents will discuss the risks that could have a positive or negative
 
 ## Persistence and Data Storage:
 
-
-# Non-functional Requiremnets
-
+# Non-functional Requirments
 
 # Risk Managment
 
