@@ -1,4 +1,4 @@
-# main page 
+# Main Page 
 
 
 ## goals
