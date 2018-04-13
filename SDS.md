@@ -1,10 +1,11 @@
-# Main Page 
-
-
+# Introduction
+This document defines the design of the JCE-Indoor-Nav project. It contains information 
+about the structure of the various components in the project, as well as the interaction between them, various UML diagrams are used in this document in order to provide a full understanding of the system.
+This document also contains a risk management table in order to reduce or avoid risks that can affect the project.
 ## Goals:
-
-This SDS will define the design of the Jce-Indoor-Nav application project. It contains information 
-about the functions and classes that are implemented, as well as the interaction between these classes. Under the Design Perspective Using UML section, diagrams are shown inorder to illustrate these interactions. 
+* Show and explain the internal architecture of the application.
+* Assure that the application will meet the requirements listed in the SRS document.
+* Assure that no problems would arise during development time.
 
 This SDS document will discuss the risks that could have an effect on this project. The Risk Management is discussed under the section Risk Managment and it defines how risks are associated with the Jce-Indoor-Nav application project. The risks will be identified, analyzed, and managed. Additionally, it will explain how risk management activities will be monitored throughout the project's lifecycle, and will provide a Risk Managment Table.
 
