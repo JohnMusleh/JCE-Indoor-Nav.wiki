@@ -43,13 +43,13 @@ this diagram was designed to spread away from the starting point to make it easi
 ## CRC Cards & Class/Object Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
 
-## Sequence and State Diagrams:
+## Sequence Diagram:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
 
 in this sequence diagram we simplified the interactions between classes, this also helps in testability, but the navigation class, needs to contain the logic required to navigate the user to the destination, in case this turn out to be more complex than necessary the navigation class can be spread into more than one class to make it simpler
  
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/StatechartDiagram1.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/NavSequenceDiagram.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/LangSequenceDiagram.png)
 
 
 this state diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
