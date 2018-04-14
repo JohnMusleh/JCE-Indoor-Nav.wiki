@@ -11,8 +11,16 @@ This SDS document will discuss the risks that could have an effect on this proje
 
 
 ## Capabilities:
+* the main capability is that the program has is the ability to navigate the user through college building.
 
-# Dsign Perspective Using UML
+main risk: we will have to implement more simple methods in order to replace this capability
+* changing the program language
+
+risk: changing between left to right languages such as English to right to left language such as Hebrew and Arabic may cause unwanted behavior in the program, such as unaligned text and boxes.
+
+
+
+# Design Perspective Using UML
 
 ## Class diagram
 
@@ -97,6 +105,11 @@ https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product
  considering that the program should be usable at this point, now we can test user's interaction with the program, seeing their's reaction will help us in optimizing the product towards a user-friendly experience,   
  
  in case of failure in testing one of the components of our program, we will mainly try to do two things, the first being the simplification of the failed unit as to provide a partially working unit to work with, and the second being replacing the failed unit as to avoid the unnecessarily spending of resources, and to increase the efficiency of making the product helping in reaching a better product for the costumer. 
+
+## Testing status
+
+we are experimenting with using google indoor API for navigation, in case of failure and to ensure that we use the best tools for this job, we are also testing with different APIs and services, such as Indoor Atlas.
+
  
  
  
