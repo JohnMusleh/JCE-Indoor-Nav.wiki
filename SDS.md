@@ -41,7 +41,7 @@ this diagram was designed to spread away from the starting point to make it easi
 
 
 ## CRC Cards & Class/Object Diagrams:
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRC.pdf)
 
 ## Sequence Diagram:
 
