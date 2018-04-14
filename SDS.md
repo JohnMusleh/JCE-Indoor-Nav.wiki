@@ -17,22 +17,42 @@ This SDS document will discuss the risks that could have an effect on this proje
 ## Class diagram
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/ClassDiagram1.svg)
+from this diagram we can see that the main class is responsible to direct the user to the screen that he or she requests. the separation of the available destination class helps make the product more flexible to change, as the destination can change independently from the program components.
+ 
 
 ## Architecture Design Pattern:
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/DeploymentDiagram1.svg)
+
+this diagram was designed to spread away from the starting point to make it easier to understand.
+ we can see here that each element links to the other elements in an inside out fashion, this makes testing easier as the working on the project can be done in different independent section that are simple to test. 
+ 
 
 
 ## CRC Cards & Class/Object Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
 ## Sequence and State Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
+in this sequence diagram we simplified the interactions between classes, this also helps in testability, but the navigation class, needs to contain the logic required to navigate the user to the destination, in case this turn out to be more complex than necessary the navigation class can be spread into more than one class to make it simpler
+ 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/StatechartDiagram1.svg)
+this state diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
+
+* in this digram the user can go back to the main screen from most of the states, these transitions has been omitted in order to let the digram become more clear and not to fill it with transitions.   
+
 
 ## Persistence and Data Storage:
 
-# Non-functional Requirments
+# Non-functional Requirements
+
+1. intuitive design: the program need to be usable by college visitor, without needing a manual, while being able to access at least 60% of the program functionality at the first time of use.
+2. speed: the program need to be usable by college visitor, without needing a manual, and in a time period less than 5 minutes for more than 70% of users.
+3. ease of use: about 80% of people using the program need to be able to use it without feeling that it is difficult to use.
+4. tidiness: the menus and screen elements needs to be relatively stable, and not keep jumping around while the user is using the program.
+
+spreading the search,view,and navigation features -instead of combining them into one- helps in accomplishing those non functional requirements, as on one hand they give the user the ability to reach different parts the program more efficiently, and on the other hand gives the program more leverage in handling user's request.
+
 
 # Risk Managment
 This Risk Managment Table  discusses all the risks that could have an effect on the JCE-Indoor-Nav project.
@@ -41,8 +61,42 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 ![](http://www.expressbcp.com/wp-content/uploads/2013/03/tramatrix.jpg)
 
 
+| Risk | Severity | chance of happening | Response  | mitigation|
+| ------------- |:-------------:| -----:|-----:|----:|
+|  Lack of knowledge | HIGH | HIGH  | Research and study needed materials, request help when needed  |use simpler algorithms and features|
+|  Difficulty knowing current floor  |  MEDIUM |HIGH| Manual floor selection option | always start from the floor that the user most likely to enter from|
+| Users not using our product after installation | HIGH  |LOW  | Simple, intuitive, and fast GUI designed for the user |redesign the GUI to fit the user|
+| Combining the project components not successful | HIGH |LOW| We shouldn't force the programmers to program to change their way of programming | adding adapter classes to link between different componenets|
+| User take a lot of time using the program| MEDIUM|MEDIUM| Using the most simple and intuitive design possible| Changing the design of the GUI to fit the user|
+
+
+
+# Storage
+
+1. the program will store user's language in the Internet browser's local storage.
+2. the map of the college will be stored in the navigation API, in a JSON object in the main application.
+3. the languages will be stored in a JSON object in the main application.
+4. college offices' data, including name and description will be also stored in a JSON object.
+5. college's points of interest (offices and facilities) will be stored in a separate JSON object.
+6. way points and routes for the navigation service will also be stored in JSON object.
+
+
 # Product Documentation 
 
 
 
 # Testing 
+ a prototype for our application has been made, which helped us in identifying the optimal way of testing the program.
+ 
+ in the beginning we will focus the our testing to the navigation API - which is the heart of the program - in order to find the best method to integrate it.
+ 
+ after testing the navigation API will we move to connecting it to our user's interface, and then to testing those elements together.
+ at the same time we will begin testing the language conversion page, checking it's results.
+ then we will move to connecting the college offices' data to the language page, in order to be able to change the language.
+ at this point all that is left to test is the combination of all the elements that has been tested, which means testing the program in terms of compatibility between those elements.
+ considering that the program should be usable at this point, now we can test user's interaction with the program, seeing their's reaction will help us in optimizing the product towards a user-friendly experience,   
+ 
+ in case of failure in testing one of the components of our program, we will mainly try to do two things, the first being the simplification of the failed unit as to provide a partially working unit to work with, and the second being replacing the failed unit as to avoid the unnecessarily spending of resources, and to increase the efficiency of making the product helping in reaching a better product for the costumer. 
+ 
+ 
+ 
