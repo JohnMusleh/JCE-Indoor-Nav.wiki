@@ -91,5 +91,6 @@ GUI Prototype: This section holds a prototype of what the GUI screens looks like
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen1.jpg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen2.jpg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/screen3.jpg)
+* pictures for demonstration, final product may be different. 
 ## HTML Prototype
 [Click Here](https://htmlpreview.github.io/?https://raw.githubusercontent.com/alkerr/JCE-Indoor-Nav/master/html%20prototype/language.html)
