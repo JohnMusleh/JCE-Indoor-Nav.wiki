@@ -51,7 +51,7 @@ in this sequence diagram we simplified the interactions between classes, this al
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/LangSequenceDiagram.png)
 
 
-this state diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
+this diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
 
 * in this diagram the user can go back to the main screen from most of the states. 
 
