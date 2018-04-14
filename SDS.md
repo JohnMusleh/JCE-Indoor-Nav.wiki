@@ -30,9 +30,9 @@ risk: changing between left to right languages such as English to right to left 
 from this diagram we can see that the main class is responsible to direct the user to the screen that he or she requests. the separation of the available destination class helps make the product more flexible to change, as the destination can change independently from the program components.
  
 
-## Architecture Design Pattern:
+## Deployment Diagram:
 
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/DeploymentDiagram1.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/deploymentdiag.png)
 
 
 this diagram was designed to spread away from the starting point to make it easier to understand.
