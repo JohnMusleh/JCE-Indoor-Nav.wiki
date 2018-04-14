@@ -17,6 +17,8 @@ This SDS document will discuss the risks that could have an effect on this proje
 ## Class diagram
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/ClassDiagram1.svg)
+
+
 from this diagram we can see that the main class is responsible to direct the user to the screen that he or she requests. the separation of the available destination class helps make the product more flexible to change, as the destination can change independently from the program components.
  
 
@@ -32,18 +34,29 @@ this diagram was designed to spread away from the starting point to make it easi
 
 ## CRC Cards & Class/Object Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
+
 ## Sequence and State Diagrams:
-![](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
+
 in this sequence diagram we simplified the interactions between classes, this also helps in testability, but the navigation class, needs to contain the logic required to navigate the user to the destination, in case this turn out to be more complex than necessary the navigation class can be spread into more than one class to make it simpler
  
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/StatechartDiagram1.svg)
+
+
 this state diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
 
-* in this digram the user can go back to the main screen from most of the states, these transitions has been omitted in order to let the digram become more clear and not to fill it with transitions.   
+* in this diagram the user can go back to the main screen from most of the states. 
 
 
 ## Persistence and Data Storage:
+1. the program will store user's language in the Internet browser's local storage.
+2. the map of the college will be stored in the navigation API, in a JSON object in the main application.
+3. the languages will be stored in a JSON object in the main application.
+4. college offices' data, including name and description will be also stored in a JSON object.
+5. college's points of interest (offices and facilities) will be stored in a separate JSON object.
+6. way points and routes for the navigation service will also be stored in JSON object.
+
 
 # Non-functional Requirements
 
@@ -58,10 +71,6 @@ spreading the search,view,and navigation features -instead of combining them int
 # Risk Managment
 This Risk Managment Table  discusses all the risks that could have an effect on the JCE-Indoor-Nav project.
 
-
-![](http://www.expressbcp.com/wp-content/uploads/2013/03/tramatrix.jpg)
-
-
 | Risk | Severity | chance of happening | Response  | mitigation|
 | ------------- |:-------------:| -----:|-----:|----:|
 |  Lack of knowledge | HIGH | HIGH  | Research and study needed materials, request help when needed  |use simpler algorithms and features|
@@ -70,16 +79,6 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 | Combining the project components not successful | HIGH |LOW| We shouldn't force the programmers to program to change their way of programming | adding adapter classes to link between different componenets|
 | User take a lot of time using the program| MEDIUM|MEDIUM| Using the most simple and intuitive design possible| Changing the design of the GUI to fit the user|
 
-
-
-# Storage
-
-1. the program will store user's language in the Internet browser's local storage.
-2. the map of the college will be stored in the navigation API, in a JSON object in the main application.
-3. the languages will be stored in a JSON object in the main application.
-4. college offices' data, including name and description will be also stored in a JSON object.
-5. college's points of interest (offices and facilities) will be stored in a separate JSON object.
-6. way points and routes for the navigation service will also be stored in JSON object.
 
 
 # Product Documentation 
