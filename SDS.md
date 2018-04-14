@@ -36,6 +36,9 @@ This SDS document will discuss the risks that could have an effect on this proje
 
 # Risk Managment
 This Risk Managment Table  discusses all the risks that could have an effect on the JCE-Indoor-Nav project.
+
+
+![](http://www.expressbcp.com/wp-content/uploads/2013/03/tramatrix.jpg)
 # Product Documentation 
 
 
