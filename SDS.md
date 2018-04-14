@@ -24,6 +24,7 @@ from this diagram we can see that the main class is responsible to direct the us
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/DeploymentDiagram1.svg)
 
+
 this diagram was designed to spread away from the starting point to make it easier to understand.
  we can see here that each element links to the other elements in an inside out fashion, this makes testing easier as the working on the project can be done in different independent section that are simple to test. 
  
@@ -32,7 +33,7 @@ this diagram was designed to spread away from the starting point to make it easi
 ## CRC Cards & Class/Object Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRCcards-page-001.jpg)
 ## Sequence and State Diagrams:
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
+![](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/navigation%20sequence.svg)
 in this sequence diagram we simplified the interactions between classes, this also helps in testability, but the navigation class, needs to contain the logic required to navigate the user to the destination, in case this turn out to be more complex than necessary the navigation class can be spread into more than one class to make it simpler
  
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/chose%20language.svg)
@@ -83,7 +84,7 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 
 # Product Documentation 
 
-
+https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product
 
 # Testing 
  a prototype for our application has been made, which helped us in identifying the optimal way of testing the program.
