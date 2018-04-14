@@ -1,2 +1,2 @@
-# prototype status:
-we have finished deciding the screens for the application, we are now in the phase of testing each component separately.
+# Prototype
+https://htmlpreview.github.io/?https://raw.githubusercontent.com/alkerr/JCE-Indoor-Nav/master/html%20prototype/language.html
