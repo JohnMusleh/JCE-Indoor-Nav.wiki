@@ -24,7 +24,7 @@ risk: changing between left to right languages such as English to right to left 
 
 ## Class diagram
 
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/ClassDiagram1.svg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/classdiag.png)
 
 
 from this diagram we can see that the main class is responsible to direct the user to the screen that he or she requests. the separation of the available destination class helps make the product more flexible to change, as the destination can change independently from the program components.
