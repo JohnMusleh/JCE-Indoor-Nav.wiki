@@ -35,7 +35,7 @@ This SDS document will discuss the risks that could have an effect on this proje
 # Non-functional Requirments
 
 # Risk Managment
-
+This Risk Managment Table  discusses all the risks that could have an effect on the JCE-Indoor-Nav project.
 # Product Documentation 
 
 # Testing 
