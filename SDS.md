@@ -43,7 +43,7 @@ Risk: changing between left to right languages such as English to right to left 
 The three nodes (client device , web server and Google API servers) communicate with eachother as shown in the diagram.  
 The client uses the web browser component to fetch the application from the web server using HTTP.  
 The application fetches the map tileset data from Google servers using Google API.  
-The application has 4 components, the locator component fetches destinations data from JSON file, this makes it easy to change the destinations information in the future.(if an office changed its location/name/hours , simply update the JSON file)
+The application has 4 components, the locator component fetches destinations data from JSON file, this makes it easy to change the destinations information in the future.(if an office changed its location/name/hours , simply update the JSON file), the RoutingService component also fetches way points data from a different JSON file.
  
 
 
