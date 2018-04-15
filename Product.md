@@ -1,12 +1,12 @@
 ## The Product
-the product is a navigation and information program that it's goal is to help new college visitor knowing what palace they need to go and where it's found
+The product is a navigation and information program for the Azrieli College of Engineering Jerusalem, the goal is to help new college students navigate through the campus and find the services they need.
 
 ## Usage
-even though the product is targeted at new college visitor it designed to be used by any visitor.
+The product is targeted at new college students.However, it is designed to be used by any visitor.
 
 ## Features
-the main feature for the program is the navigation to the required office. 
-the other features are getting offices' description, and multiple language support.
+The main feature for the program is the navigation to the required office. 
+The other features are getting offices' description, and multiple language support.
 
 ## Scope
 
