@@ -17,7 +17,7 @@ The Risk Management is discussed under the section Risk Managment and it defines
 * Multi-Language: allow user to change application language at any time during usage, language will be stored locally for each user.
 Risk: changing between left to right languages such as English to right to left language such as Hebrew and Arabic may cause unwanted behavior in the program, such as unaligned text and boxes.
 
-*List and search destinations: display all available destinations and allow user to search for a specific destination either by name or by service provided.
+* List and search destinations: display all available destinations and allow user to search for a specific destination either by name or by service provided.
 
 
 
