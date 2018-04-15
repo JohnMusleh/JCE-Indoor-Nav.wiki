@@ -1,22 +1,26 @@
 # Introduction
 This document defines the design of the JCE-Indoor-Nav project. It contains information 
 about the structure of the various components in the project, as well as the interaction between them, various UML diagrams are used in this document in order to provide a full understanding of the system.  
-This document also contains a risk management table in order to reduce or avoid risks that can affect the project.
+This document also contains a risk management table in order to reduce or avoid risks that can affect the project during development.
+The Risk Management is discussed under the section Risk Managment and it defines how risks are associated with the application. The risks will be identified, analyzed, and managed.
 ## Goals:
 * Show and explain the internal architecture of the application.
 * Assure that the application will meet the requirements listed in the SRS document.
 * Assure that no problems would arise during development time.
-
-This SDS document will discuss the risks that could have an effect on this project. The Risk Management is discussed under the section Risk Managment and it defines how risks are associated with the Jce-Indoor-Nav application project. The risks will be identified, analyzed, and managed. Additionally, it will explain how risk management activities will be monitored throughout the project's lifecycle, and will provide a Risk Managment Table.
+* List all possible risks and the retaliation for each of them.
 
 
 ## Capabilities:
-* the main capability is that the program has is the ability to navigate the user through college building.
+* Navigation: allow user to navigate to a specific destination through the college campus.
 
-main risk: we will have to implement more simple methods in order to replace this capability
-* changing the program language
 
-risk: changing between left to right languages such as English to right to left language such as Hebrew and Arabic may cause unwanted behavior in the program, such as unaligned text and boxes.
+* Multi-Language: allow user to change application language at any time during usage, language will be stored locally for each user.
+Risk: changing between left to right languages such as English to right to left language such as Hebrew and Arabic may cause unwanted behavior in the program, such as unaligned text and boxes.
+
+*List and search destinations: display all available destinations and allow user to search for a specific destination either by name or by service provided.
+
+
+
 
 
 
