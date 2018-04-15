@@ -30,8 +30,10 @@ Risk: changing between left to right languages such as English to right to left 
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/classdiag.png)
 
-
-from this diagram we can see that the main class is responsible to direct the user to the screen that he or she requests. the separation of the available destination class helps make the product more flexible to change, as the destination can change independently from the program components.
+Map class fetches tileset data of the building map from Google Maps API.
+The Locator class fetches the data of all available destinations from JSON file sitting in the server and provide it to the Map and Menu class.
+The RoutingService gets the tileset data from the Map class and can provide the Map with a Route(list of way points) for the map to draw.
+The LanguageService updates Menu and Map with the selected language.
  
 
 ## Deployment Diagram:
