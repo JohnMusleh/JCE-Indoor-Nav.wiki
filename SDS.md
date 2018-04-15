@@ -50,26 +50,17 @@ The application has 4 components, the locator component fetches destinations dat
 ## CRC Cards & Class/Object Diagrams:
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRC.png)
 
-## Sequence Diagram:
-
-in this sequence diagram we simplified the interactions between classes, this also helps in testability, but the navigation class, needs to contain the logic required to navigate the user to the destination, in case this turn out to be more complex than necessary the navigation class can be spread into more than one class to make it simpler
- 
+## Sequence Diagram: 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/NavSequenceDiagram.png)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/LangSequenceDiagram.png)
 
-
-this diagram shows the user interaction in the program, and in this diagram we can see that the sections are independent of each other, which will help the user in choosing the appropriate action to use the program.
-
-* in this diagram the user can go back to the main screen from most of the states. 
-
+These diagrams shows the user interaction in the application and how the different components communicate with eachother to provide the user his needs.
 
 ## Persistence and Data Storage:
-1. the program will store user's language in the Internet browser's local storage.
-2. the map of the college will be stored in the navigation API, in a JSON object in the main application.
-3. the languages will be stored in a JSON object in the main application.
-4. college offices' data, including name and description will be also stored in a JSON object.
-5. college's points of interest (offices and facilities) will be stored in a separate JSON object.
-6. way points and routes for the navigation service will also be stored in JSON object.
+1. The application will store user's language in the web browser's local storage.
+2. The map of the college campus will be stored in Google servers and fetched using Google Maps API.
+3. The list of all destinations and information for each destination(location, hours, name) are stored in a JSON file in the server.
+4. Way points are stored in a JSON file in the webserver.
 
 
 # Non-functional Requirements
