@@ -91,21 +91,21 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product
 
 # Testing 
- a prototype for our application has been made, which helped us in identifying the optimal way of testing the program.
+A prototype for our application has been made, which helped us in identifying the optimal way of testing the program.
  
- in the beginning we will focus the our testing to the navigation API - which is the heart of the program - in order to find the best method to integrate it.
+ At first we will focus the our testing to the navigation API - which is the heart of the program - in order to find the best method to integrate it.
  
- after testing the navigation API will we move to connecting it to our user's interface, and then to testing those elements together.
- at the same time we will begin testing the language conversion page, checking it's results.
- then we will move to connecting the college offices' data to the language page, in order to be able to change the language.
- at this point all that is left to test is the combination of all the elements that has been tested, which means testing the program in terms of compatibility between those elements.
- considering that the program should be usable at this point, now we can test user's interaction with the program, seeing their's reaction will help us in optimizing the product towards a user-friendly experience,   
+ After testing the navigation API will we move to connecting it to our user's interface, and then to testing those elements together.
+ At the same time we will begin testing the language conversion page, checking it's results.
+ Then we will move to connecting the college offices' data to the language page, in order to be able to change the language.
+ At this point all that is left to test is the combination of all the elements that has been tested, which means testing the program in terms of compatibility between those elements.
+ Considering that the program should be usable at this point, now we can test user's interaction with the program, seeing their's reaction will help us in optimizing the product towards a user-friendly experience,   
  
- in case of failure in testing one of the components of our program, we will mainly try to do two things, the first being the simplification of the failed unit as to provide a partially working unit to work with, and the second being replacing the failed unit as to avoid the unnecessarily spending of resources, and to increase the efficiency of making the product helping in reaching a better product for the costumer. 
+ In case of failure in testing one of the components of our program, we will mainly try to do two things, the first being the simplification of the failed unit as to provide a partially working unit to work with, and the second being replacing the failed unit as to avoid the unnecessarily spending of resources, and to increase the efficiency of making the product helping in reaching a better product for the costumer. 
 
 ## Testing status
 
-we are experimenting with using google indoor API for navigation, in case of failure and to ensure that we use the best tools for this job, we are also testing with different APIs and services, such as Indoor Atlas.
+We are experimenting with using google indoor API for navigation, in case of failure and to ensure that we use the best tools for this job, we are also testing with different APIs and services, such as Indoor Atlas.
 
  
  
