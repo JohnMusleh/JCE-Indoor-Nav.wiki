@@ -48,7 +48,7 @@ The application has 4 components, the locator component fetches destinations dat
 
 
 ## CRC Cards & Class/Object Diagrams:
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRC.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/CRC1.png)
 
 ## Sequence Diagram: 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/NavSequenceDiagram.png)
