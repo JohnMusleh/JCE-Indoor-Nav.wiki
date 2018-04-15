@@ -65,12 +65,12 @@ These diagrams shows the user interaction in the application and how the differe
 
 # Non-functional Requirements
 
-1. intuitive design: the program need to be usable by college visitor, without needing a manual, while being able to access at least 60% of the program functionality at the first time of use.
-2. speed: the program need to be usable by college visitor, without needing a manual, and in a time period less than 5 minutes for more than 70% of users.
-3. ease of use: about 80% of people using the program need to be able to use it without feeling that it is difficult to use.
-4. tidiness: the menus and screen elements needs to be relatively stable, and not keep jumping around while the user is using the program.
+1. Intuitive design: the application needs to be usable by any college visitor, without needing a manual, while being able to access at least 60% of the application functionality at the first time of use.
+2. Speed: the application needs to be usable by any college visitor, without needing a manual, and in a time period less than 5 minutes for more than 70% of users.
+3. Ease of use: about 80% of people using the program need to be able to use it without feeling that it is difficult to use.
+4. Tidiness: the menus and screen elements needs to be relatively stable, and not keep jumping around while the user is using the program.
 
-spreading the search,view,and navigation features -instead of combining them into one- helps in accomplishing those non functional requirements, as on one hand they give the user the ability to reach different parts the program more efficiently, and on the other hand gives the program more leverage in handling user's request.
+Spreading the search,change language,and navigation features -instead of combining them into one- helps in accomplishing those non functional requirements, as on one hand they give the user the ability to reach different parts of the program more efficiently, and on the other hand gives the program more leverage in handling user's request.
 
 
 # Risk Managment
