@@ -57,10 +57,10 @@ The application has 4 components, the locator component fetches destinations dat
 These diagrams shows the user interaction in the application and how the different components communicate with eachother to provide the user his needs.
 
 ## Persistence and Data Storage:
-1. The application will store user's language in the web browser's local storage.
-2. The map of the college campus will be stored in Google servers and fetched using Google Maps API.
-3. The list of all destinations and information for each destination(location, hours, name) are stored in a JSON file in the server.
-4. Way points are stored in a JSON file in the webserver.
+* The application will store user's selected language in the web browser's local storage.
+* The map of the college campus will be stored in Google servers and fetched using Google Maps API.
+* The list of all destinations and information for each destination(location, hours, name etc.) are stored in a JSON file in the server.
+* Way points (tileset co-ordinates representing where a person can move in the map) are stored in a JSON file in the webserver.
 
 
 # Non-functional Requirements
