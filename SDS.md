@@ -28,7 +28,7 @@ Risk: changing between left to right languages such as English to right to left 
 
 ## Class diagram
 
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/classdiag.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/classdiag1.png)
 
 * Map class fetches tileset data of the building map from Google Maps API.  
 * The Locator class fetches the data of all available destinations from JSON file sitting in the server and provide it to the Map and Menu class, it also translates geographical co-ordinates to tileset co-ordinates.
