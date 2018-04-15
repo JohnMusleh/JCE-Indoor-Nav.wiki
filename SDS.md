@@ -30,10 +30,10 @@ Risk: changing between left to right languages such as English to right to left 
 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/sds/classdiag.png)
 
-Map class fetches tileset data of the building map from Google Maps API.
-The Locator class fetches the data of all available destinations from JSON file sitting in the server and provide it to the Map and Menu class.
-The RoutingService gets the tileset data from the Map class and can provide the Map with a Route(list of way points) for the map to draw.
-The LanguageService updates Menu and Map with the selected language.
+Map class fetches tileset data of the building map from Google Maps API.  
+The Locator class fetches the data of all available destinations from JSON file sitting in the server and provide it to the Map and Menu class.  
+The RoutingService gets the tileset data from the Map class and can provide the Map with a Route(list of way points) for the map to draw.  
+The LanguageService updates Menu and Map with the selected language.  
  
 
 ## Deployment Diagram:
