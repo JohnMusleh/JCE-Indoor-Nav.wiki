@@ -80,10 +80,11 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 | ------------- |:-------------:| -----:|-----:|----:|
 |  Lack of knowledge | HIGH | HIGH  | Research and study needed materials, request help when needed  |use simpler algorithms and features|
 |  Difficulty knowing current floor  |  MEDIUM |HIGH| Manual floor selection option | always start from the floor that the user most likely to enter from|
-| Users not using our product after installation | HIGH  |LOW  | Simple, intuitive, and fast GUI designed for the user |redesign the GUI to fit the user|
+| Users not using our product after deployment| HIGH  |LOW  | Simple, intuitive, and fast GUI designed for the user |redesign the GUI to fit the user|
 | Combining the project components not successful | HIGH |LOW| We shouldn't force the programmers to program to change their way of programming | adding adapter classes to link between different componenets|
 | User take a lot of time using the program| MEDIUM|MEDIUM| Using the most simple and intuitive design possible| Changing the design of the GUI to fit the user|
-
+| Google Maps services take long time to create floor plan| HIGH| MEDIUM | Research other API's | Use other API's|
+| College does not give us permission to put our link on the website| LOW | LOW | Out of our hands| College will have to advertise our product| 
 
 
 # Product Documentation 
