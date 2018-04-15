@@ -85,7 +85,7 @@ This Risk Managment Table  discusses all the risks that could have an effect on 
 | User take a lot of time using the program| MEDIUM|MEDIUM| Using the most simple and intuitive design possible| Changing the design of the GUI to fit the user|
 | Google Maps services take long time to create floor plan| HIGH| MEDIUM | Research other API's | Use other API's|
 | College does not give us permission to put our link on the website| LOW | LOW | Out of our hands| College will have to advertise our product| 
-
+|The project owner can change the project requirements any time |MEDIUM|MEDIUM|	Using Agile programming| integrating changes into the current version instead of starting over|
 
 # Product Documentation 
 
