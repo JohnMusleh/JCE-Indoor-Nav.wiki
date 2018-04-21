@@ -7,12 +7,11 @@ All tasks are represented as an issue, when a task is done the issue is closed. 
 | ------------ |:-------------:| :-----------------:|
 |Create a tiled map for each floor | 1 | 1 |
 |Collect destinations information for each floor | 2 | 1 |
+| Write languageService component and connect it to map | 3 | 1 |
+| Write locator component and connect it to map | 4 | 2 |
+| Write routingService component and connect it to map | 5 | 2 |
+| Write GUI and connect it with all the components | 6 | 2 |
 
-* 
-* Write languageService component and connect it to map.
-* Write locator component and connect it to map.
-* Write routingService component and connect it to map.
-* Write GUI and connect it with all the components.
 # Version Control
 
 # Prototype
