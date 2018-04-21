@@ -41,3 +41,14 @@ we will use Git-hub services to implement Agile programming method, such as Git-
 # Next Iteration Planning
 the next iteration will involve building a basic version of each element from the other iterations (navigation, offices descriptions, language support, and GUI) and starting on the navigation phase, which will involve a hopefully finished navigation interface with all it's elements implemented such as live GPS coordinations support, dynamic map, route planning and visual route directions. 
 
+# links:
+[SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)
+[SDS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS)
+[User Manual](https://github.com/alkerr/JCE-Indoor-Nav/wiki/User-Manual)
+[Product documentation](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product-documentation)
+[Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)
+[Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
+
+
+
+
