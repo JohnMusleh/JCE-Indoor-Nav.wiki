@@ -19,8 +19,6 @@ our goal in this iteration is to provide a stable and good cornerstone for our d
 we will follow the class in dividing the project into iterations, which means four iteration that are in sync with the class submission, these four iterations will respectively focus on these subjects: navigation, offices description and search, multi-language support, and GUI. each iteration will involve some parts of the rest of the iteration -to insure compatibility- but will focus on it's current objective.
     
 
-# Version Control
-
 # Prototype
 Our prototype is to build an indoor map with all destination locations listed in the map, in the SDS document we mentioned that we are trying to upload the floor plans to Google Indoor, we tried Google Indoor and turns out it will take atleast 4 months to be done, therefore we have decided to create our own tiled map and to use Leaflet js which is a javascript library for mapping, we are currently in the process of creating a map for each floor.  
 this is the navigation prototype, it is implemented using angular 2 
