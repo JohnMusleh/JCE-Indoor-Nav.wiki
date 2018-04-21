@@ -15,5 +15,5 @@ All tasks are represented as an issue, when a task is done the issue is closed. 
 # Version Control
 
 # Prototype
-
+Our prototype is to build an indoor map with all destination locations listed in the map, in the SDS document we mentioned that we are trying to upload the floor plans to Google Indoor, we tried Google Indoor and turns out it will take atleast 4 months to be done, therefore we have decided to create our own tiled map and to use Leaflet js which is a javascript library for mapping, we are currently in the process of creating a map for each floor.
 # Product Documentation
