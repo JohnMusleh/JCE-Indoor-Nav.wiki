@@ -7,7 +7,7 @@ All tasks are represented as an issue, when a task is done the issue is closed. 
 | ------------ |:-------------:| :-----------------:|
 |Create a tiled map for each floor | 1 | 1 |
 |Collect destinations information for each floor | 2 | 1 |
-|location database| provides available destinations with description|
+
 * 
 * Write languageService component and connect it to map.
 * Write locator component and connect it to map.
