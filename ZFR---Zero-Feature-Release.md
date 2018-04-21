@@ -3,7 +3,12 @@ This document summarizes the first iteration which is iteration zero, the first 
 All tasks are represented as an issue, when a task is done the issue is closed. (the board is automatically updated this way)
 
 # Product Backlog
-
+* Create a tiled map for each floor.
+* Collect destinations information for each floor.
+* Write languageService component and connect it to map.
+* Write locator component and connect it to map.
+* Write routingService component and connect it to map.
+* Write GUI and connect it with all the components.
 # Version Control
 
 # Prototype
