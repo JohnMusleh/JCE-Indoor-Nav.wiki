@@ -1,6 +1,6 @@
 # Overview
-This document summarizes the first iteration which is iteration zero. The first iteration is about planning, We create a kanban board and list all the tasks required to complete the project in the product backlog, We also begin to plan for the next iteration (iteration 1).  
-All tasks are represented as an issue, When a task is done the issue is closed. (The board is automatically updated this way).
+This document summarizes the first iteration which is iteration zero. The first iteration is about planning. We create a kanban board and list all the tasks required to complete the project in the product backlog. We also begin to plan for the next iteration (iteration 1).  
+All tasks are represented as an issue. When a task is done the issue is closed. (The board is automatically updated this way).
 
 # Iteration Goals
 Our goal in this iteration is to provide a stable and good cornerstone for our development process. In order to do so, we have focused our efforts on choosing and building a good development environment for our team members. We have chosen to use angular as our main programing language and after some consideration we have come to the conclusion it's the best to use the class's version control and other equipment, such as git, visual code, and firebase.
