@@ -28,4 +28,4 @@ you can test each component separately or the whole program by building the prog
 to make a different version, simply commit the program to a different branch, and link your version with appropriate details and documentation on the main wiki and on the main branch readme.md.
 
 ## bug report
-if you've seen a bug please add an issue and project card describing the bug and when and where you Encounter it, and include the conditions that led to it, so that it can be replicated in order to know how to fix it, and if possible attach a screen shot of the bug.
+if you've seen a bug please add an issue and project card on the project board describing the bug and when and where you Encounter it, and include the conditions that led to it, so that it can be replicated in order to know how to fix it, and if possible attach a screen shot of the bug.
