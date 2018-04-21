@@ -12,7 +12,9 @@ The other features are getting offices' description, and multiple language suppo
 ## product architecture
 the program will be made according to the SDS page.
 https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS
+
 ## Distribution
+the code will be shared among the programmers using git-hub with git, on a branch that has been chosen and known by the programmers.
 
 
 ## how to build the program
