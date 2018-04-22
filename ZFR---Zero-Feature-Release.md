@@ -41,11 +41,11 @@ we will use Github services to implement Agile programming method, such as Githu
 # Next Iteration Planning
 The next iteration we will be completing making tiled maps for each floor , collect all the destination information and add it to the maps created.
 # links:
-[SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)
-[SDS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS)
-[User Manual](https://github.com/alkerr/JCE-Indoor-Nav/wiki/User-Manual)
-[Product documentation](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product-documentation)
-[Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)
+[SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)  
+[SDS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS)  
+[User Manual](https://github.com/alkerr/JCE-Indoor-Nav/wiki/User-Manual)  
+[Product documentation](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product-documentation)  
+[Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)  
 [Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
 
 
