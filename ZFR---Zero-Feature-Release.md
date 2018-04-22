@@ -23,7 +23,8 @@ We will follow the class in dividing the project into iterations, which means fo
 Our prototype is to build an indoor map with all destination locations listed in the map, in the SDS document we mentioned that we are trying to upload the floor plans to Google Indoor, we tried Google Indoor and turns out it will take at least 4 months to be done, and so we chose to switch to Indoor Atlas API but in the end it turns out that it's not compatible with angular, therefore we have finally decided to make our own navigation service, to create our own tiled map and to use Leaflet js which is a javascript library for mapping, we are currently in the process of creating a map for each floor.  
 this is the navigation prototype, it is implemented using angular 2 
 https://navigation-prototype1.firebaseapp.com  
-floor -1 tiled map : [Click Here](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/maps/floor-1/index.html)
+floor -1 tiled map : [Click Here](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/maps/floor-1/index.html)  
+floor -2 tiled map : [Click Here](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/maps/floor-2/index.html)
 
 
 # Meeting Summaries
