@@ -3,7 +3,7 @@ This document summarizes the first iteration which is iteration zero, the first 
 All tasks are represented as an issue, when a task is done the issue is closed. (the board is automatically updated this way)
 
 # Iteration Goals
-our goal in this iteration is to provide a stable and good cornerstone for our development process, in order to do so we have focused our efforts on choosing and building a good development environment for our team members, we have chosen to use angular as our main programing language and after some consideration we have come to the conclusion it's the best to use the class's version control and other equipment, such as git, visual code, and firebase.
+Our goal in this iteration is to provide a stable and good cornerstone for our development process, in order to do so we have focused our efforts on choosing and building a good development environment for our team members, we have chosen to use angular as our main programing language and after some consideration we have come to the conclusion it's the best to use the class's version control and other equipment, such as git, visual code, and firebase.
      
 # Product Backlog
 | Task | Priority | Estimate |
