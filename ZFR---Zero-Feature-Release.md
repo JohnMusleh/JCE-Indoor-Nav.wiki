@@ -16,7 +16,7 @@ our goal in this iteration is to provide a stable and good cornerstone for our d
 | Write GUI and connect it with all the components | 6 | 2 |
 
 # Total Estimation
-we will follow the class in dividing the project into iterations, which means four iteration that are in sync with the class submission, these four iterations will respectively focus on these subjects: navigation, offices description and search, multi-language support, and GUI. each iteration will involve some parts of the rest of the iteration -to insure compatibility- but will focus on it's current objective.
+We will follow the class in dividing the project into iterations, which means four iteration that are in sync with the class submission, these four iterations will respectively focus on these subjects: navigation, offices description and search, multi-language support, and GUI. each iteration will involve some parts of the rest of the iteration -to insure compatibility- but will focus on it's current objective.
     
 
 # Prototype
@@ -26,20 +26,20 @@ https://navigation-prototype1.firebaseapp.com
 
 
 # Meeting Summaries
-we have presented our project SRS to our costumer, we still didn't receive a response from them. 
+We have presented our project SRS to our costumer, we still didn't receive a response from them. 
 
 
 # Process, Methods 
 we will use Agile programming method with Kan-ban, which will be used to guide us through the process of finishing each iteration. 
 
 # Tools
-our programming language that we will use will be angular 2.
-we will use Git-hub to share the code between our programmers, which will make it easier to submit iteration results.
-we will use Git-hub services to implement Agile programming method, such as Git-hub Issues, Git-hub Project,...
+We will be using angular 2 framework.
+we will use Github to share the code between our programmers, which will make it easier to submit iteration results.
+we will use Github services to implement Agile programming method, such as Github Issues, Github Project,...
  
  
 # Next Iteration Planning
-the next iteration will involve building a basic version of each element from the other iterations (navigation, offices descriptions, language support, and GUI) and starting on the navigation phase, which will involve a hopefully finished navigation interface with all it's elements implemented such as live GPS coordinations support, dynamic map, route planning and visual route directions. 
+The next iteration will involve building a basic version of each element from the other iterations (navigation, offices descriptions, language support, and GUI) and starting on the navigation phase, which will involve a hopefully finished navigation interface with all it's elements implemented such as live GPS coordinations support, dynamic map, route planning and visual route directions. 
 
 # links:
 [SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)
