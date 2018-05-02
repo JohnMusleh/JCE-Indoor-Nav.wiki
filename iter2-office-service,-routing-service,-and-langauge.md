@@ -1,0 +1,1 @@
+in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination
