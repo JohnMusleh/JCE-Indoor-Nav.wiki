@@ -26,6 +26,9 @@ unfortunately leaflet js doesn't support all the functionality needed for the na
 * carlos and antonio: design the internal structure of the classes and functions, build the navigation algorithms, document these information, started documenting the MVP page and making it ready for the other team members results, and converted map view prototype to angular.
 
 * hana: edited the college map using photoshop to remove sensitive information and modified the map for our purpose, built the tile maps, tested the tile maps using javascript, started implementing leaflet js into angular, and built the tile map prototype.
+
+# results
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/algorithms/20180430_125851.jpg)
      
 
 # Next Iteration Planning
