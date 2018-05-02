@@ -1,5 +1,5 @@
 # Overview
-This document summarizes the MVP iteration, it is about following the plan that we made in the previous iteration , we will follow, extend, and optimize the kanban board and the tasks required to complete the project in the product backlog, we also begin to plan for the next iteration (iteration 2).  
+This document summarizes the MVP iteration, it is about following the plan that we made in the previous iteration , we will follow, extend, and optimize the kanban board and the tasks required to complete the project in the product backlog, we also begin to plan for the next iteration.  
 All tasks are represented as an issue, when a task is done the issue is closed. (the board is automatically updated this way)
 
 # Iteration Goals
