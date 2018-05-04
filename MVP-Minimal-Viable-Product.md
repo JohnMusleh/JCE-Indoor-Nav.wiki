@@ -37,7 +37,7 @@ unfortunately leaflet js doesn't support all the functionality needed for the na
 
 # results
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/algorithms/20180430_125851.jpg)
-     
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/algorithms/20180504_113707.jpg)
 
 # Next Iteration Planning
 The next iteration we will be completing the office information service, compile the destination information that we collected in this iteration and add it to the maps that we created, also we will be working on the routing service that will manage the back-end of the navigation part. 
