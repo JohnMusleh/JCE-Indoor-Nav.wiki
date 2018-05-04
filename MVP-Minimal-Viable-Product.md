@@ -36,8 +36,14 @@ unfortunately leaflet js doesn't support all the functionality needed for the na
 * team 3: edited the college map using photoshop to remove sensitive information and modified the map for our purpose, built the tile maps, tested the tile maps using javascript, started implementing leaflet js into angular, and built the tile map prototype.
 
 # results
+
+## how we will implement leaflet js 
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/algorithms/20180430_125851.jpg)
+leaflet splits it's view into three layers (map, markers, and buttons), that are stacked on top of each other. each layer will be responsible for different things, and they will be connected with each other through the program logic.
+
+## how the routing service works
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/algorithms/20180504_113707.jpg)
+this service knows all the available paths, and if we pass a starting point and a destination to it, it will calculate the best route to get to the destination, this information will then be translated into a routing layer that leaflet js will draw above the map layer. 
 
 # Next Iteration Planning
 The next iteration we will be completing the office information service, compile the destination information that we collected in this iteration and add it to the maps that we created, also we will be working on the routing service that will manage the back-end of the navigation part. 
