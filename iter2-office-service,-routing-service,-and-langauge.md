@@ -1,37 +1,37 @@
 # introduction 
 in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination
 # Overview
-This document summarizes the MVP iteration, it is about following the plan that we made in the previous iteration , we will follow, extend, and optimize the kanban board and the tasks required to complete the project in the product backlog, we also begin to plan for the next iteration.  
-All tasks are represented as an issue, when a task is done the issue is closed. (the board is automatically updated this way)
+This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.  
 
 # Iteration Goals
-Our goal in this iteration is to provide a stable and good cornerstone for the rest of the code and data to rest upon, in order to do so we split performing each task into two steps, the first is making a simplified version for each function, class, and json object and testing it for readiness, suitability and optimization, and then filling it with the proper data. we have to do so because there is a huge amount of data that need to go into each object and in case the format needs to be changed we will have to start from the beginning wasting a lot of time, we have chosen to use javascript as our simplified version language because it allows us to easily change core elements in the object without problems, compared to angular in which we have to modify other parts of the program because of compilation errors. and after much consideration we have come to the conclusion it's the best to use javascript first to implement the features, and then porting it to angular.
+Our goal in this iteration is to provide a presentable product that can demonstrate it's functionality, in order to do so we will make a simple GUI that uses the current code to show where has the project reached so far. 
+
+
+
+# Iteration plan
+## first part
+## second part 
+## third part
+//paragraph the summerize the plan
 
 # iteration results
-until now there has been significant progress regarding the start of our program, and there has come to light a lot of additional information.
 
 ## archived results
-* have nearly finished collecting data for the offices in the college
-* have converted the main working environment to angular 2
-* have finished converting the college map into tile map format
-* have started on processing the office information and converting to the proper format
-* have started on building the code algorithms and internal class and functions design
-* have started on using leaflet js to build the user interface to view the tile map
 
-## findings regarding the navigation feature
-unfortunately leaflet js doesn't support all the functionality needed for the navigation feature, and in order to continue with the project, we have decided that it's best to continue using it -instead of trying to find an alternative- and implementing the missing feature by ourselves.  because of this the navigation functionality will take an extra amount of time to be finished, most probably by the start of the next iteration. 
 
 
 # work division in this iteration 
-* lina and mohammed: collect office information
+* lina and mohammed:
 
-* carlos and antonio: design the internal structure of the classes and functions, build the navigation algorithms, document these information, started documenting the MVP page and making it ready for the other team members results, and converted map view prototype to angular.
+* carlos and antonio: 
 
-* hana: edited the college map using photoshop to remove sensitive information and modified the map for our purpose, built the tile maps, tested the tile maps using javascript, started implementing leaflet js into angular, and built the tile map prototype.
+* hana: 
      
 
 # Next Iteration Planning
-The next iteration we will be completing the office information service, compile the destination information that we collected in this iteration and add it to the maps that we created, also we will be working on the routing service that will manage the back-end of the navigation part. 
+The next iteration we will be completing the language service, process the destination information that we compiled in this iteration and add it to the GUI that we created, also we will be working on the finished GUI.
+
+
 # links:
 [SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)  
 [SDS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS)  
