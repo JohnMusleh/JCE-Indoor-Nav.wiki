@@ -6,7 +6,7 @@ All tasks are represented as an issue, when a task is done the issue is closed. 
 Our goal in this iteration is to provide a stable and good cornerstone for the rest of the code and data to rest upon, in order to do so we split performing each task into two steps, the first is making a simplified version for each function, class, and json object and testing it for readiness, suitability and optimization, and then filling it with the proper data. we have to do so because there is a huge amount of data that need to go into each object and in case the format needs to be changed we will have to start from the beginning wasting a lot of time, we have chosen to use javascript as our simplified version language because it allows us to easily change core elements in the object without problems, compared to angular in which we have to modify other parts of the program because of compilation errors. and after much consideration we have come to the conclusion it's the best to use javascript first to implement the features, and then porting it to angular.
 
 ## Iteration plan
-W split into three teams, that will do the following:
+We split into three teams, that will do the following:
 * collect office data and compile it
 * build the college tile map
 * start designing the routing algorithms that will be used 
