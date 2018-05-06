@@ -21,7 +21,7 @@ We split into three teams, that will do the following:
 * Started on building the code algorithms and internal class and functions design
 * Started on using leaflet js to build the user interface for the map
 
-[source code](https://github.com/alkerr/JCE-Indoor-Nav/tree/master/src)
+[source code](https://github.com/alkerr/JCE-Indoor-Nav/tree/master/src)  
 [routing algorithm](https://github.com/alkerr/JCE-Indoor-Nav/tree/master/routing-service)
 this algorithm is yet to be added to the AzrieliMap.js module
 ## Navigation feature issue
@@ -33,7 +33,7 @@ leaflet splits it's view into three layers (map, markers, and buttons), that are
 ## Routing Service
 This service knows all the available paths, and if we pass a starting point and a destination to it, it will calculate the best route to get to the destination, this information will then be translated into a routing layer that leaflet js will draw above the map layer. 
 # Work division in this iteration 
-* Team 1: collect office information // add the other things that need to be added
+* Team 1: collect all office information including locations and services.
 
 * Team 2: design the internal structure of the classes and functions, build the navigation algorithms, document these information, started documenting the MVP page and making it ready for the other team members results.
 
