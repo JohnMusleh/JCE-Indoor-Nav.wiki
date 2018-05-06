@@ -21,6 +21,7 @@ We split into three teams, that will do the following:
 * Started on building the code algorithms and internal class and functions design
 * Started on using leaflet js to build the user interface for the map
 
+[source code](https://github.com/alkerr/JCE-Indoor-Nav/tree/master/src)
 ## Navigation feature issue
 Unfortunately leaflet js doesn't support all the functionality needed for the navigation feature, and in order to continue with the project, we have decided that it's best to continue using it (instead of trying to find an alternative) and implementing the missing feature by ourselves.  because of this the navigation functionality will take an extra amount of time to be finished, most likely by the start of the next iteration. 
 
