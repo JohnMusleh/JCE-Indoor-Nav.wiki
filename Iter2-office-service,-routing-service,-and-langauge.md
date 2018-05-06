@@ -25,7 +25,7 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 * carlos and antonio: 
 
-* hana: 
+* john: 
      
 
 # Next Iteration Planning
