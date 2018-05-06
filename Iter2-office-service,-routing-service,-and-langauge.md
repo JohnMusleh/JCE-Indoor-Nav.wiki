@@ -8,12 +8,6 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 
-# Iteration plan
-## first part
-## second part 
-## third part
-//paragraph the summerize the plan
-
 # iteration results
 
 ## archived results
