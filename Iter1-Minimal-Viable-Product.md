@@ -24,21 +24,17 @@ We split into three teams, that will do the following:
 ## Navigation feature issue
 Unfortunately leaflet js doesn't support all the functionality needed for the navigation feature, and in order to continue with the project, we have decided that it's best to continue using it (instead of trying to find an alternative) and implementing the missing feature by ourselves.  because of this the navigation functionality will take an extra amount of time to be finished, most likely by the start of the next iteration. 
 
+## LeafletJS
+leaflet splits it's view into three layers (map, markers, and buttons), that are stacked on top of each other. each layer will be responsible for different things, and they will be connected with each other through the program logic.
 
+## Routing Service
+This service knows all the available paths, and if we pass a starting point and a destination to it, it will calculate the best route to get to the destination, this information will then be translated into a routing layer that leaflet js will draw above the map layer. 
 # Work division in this iteration 
 * Team 1: collect office information // add the other things that need to be added
 
 * Team 2: design the internal structure of the classes and functions, build the navigation algorithms, document these information, started documenting the MVP page and making it ready for the other team members results.
 
 * Team 3: Create the college map using photoshop to remove sensitive information and modified the map for our purpose, build the tile maps, tested the tile maps using javascript, and built the tile map prototype.
-
-# Results
-
-## LeafletJS
-leaflet splits it's view into three layers (map, markers, and buttons), that are stacked on top of each other. each layer will be responsible for different things, and they will be connected with each other through the program logic.
-
-## Routing Service
-This service knows all the available paths, and if we pass a starting point and a destination to it, it will calculate the best route to get to the destination, this information will then be translated into a routing layer that leaflet js will draw above the map layer. 
 
 # Next Iteration Planning
 The next iteration we will be completing the office information service, compile the destination information that we collected in this iteration and add it to the maps that we created, initialize angular project and start adding javascript modules to angular, we will also be working on the routing service that will manage the back-end of the navigation part.
