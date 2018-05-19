@@ -20,6 +20,10 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * carlos and antonio: 
 
 * john: 
+
+
+# work progress
+how the work progressed during this iteration
      
 
 # Next Iteration Planning
