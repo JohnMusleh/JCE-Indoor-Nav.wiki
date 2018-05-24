@@ -10,7 +10,6 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 # iteration results
 
-## archived results
 
 
 
@@ -24,6 +23,8 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 # work progress
 how the work progressed during this iteration
+
+
      
 
 # Next Iteration Planning
@@ -37,6 +38,16 @@ The next iteration we will be completing the language service, process the desti
 [Product documentation](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Product-documentation)  
 [Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)  
 [Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
+
+# archived results pictures
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graph.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenudown.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuup.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuupdate1.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/nodedelete.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/nodedeleted.jpg)
+
+
 
 
 
