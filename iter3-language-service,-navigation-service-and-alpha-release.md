@@ -46,6 +46,10 @@ it's progressing smoothly compared to the last iteration (we had to do some extr
 the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
 we have made considerable progress until this point, we hope for the project to continue and finish successfully. 
 
+- [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
+
+
+
 # Next Iteration Planning
 The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project.
 
