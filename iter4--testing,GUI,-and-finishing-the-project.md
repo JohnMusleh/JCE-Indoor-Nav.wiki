@@ -39,7 +39,7 @@ how the work progressed during this iteration
 [Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
 
 # archived results pictures
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graph.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter4/geoservice.jpg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenudown.png)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuup.png)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuupdate1.png)
