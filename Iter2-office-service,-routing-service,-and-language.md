@@ -9,12 +9,32 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 # iteration results
+## carlos:  
+* finished the graph for the college, it now covers the whole campus.
+* finished making the graphing service that converts the graph into a usable form that can be used with the previous iterations services(graphing and distances).
+* finished applying all the correct distances in the graph so that it properly connects the college in the real world to the graph
+* finished making the graph making interface that is used in the graph making program 
+## antonio:
+* finished making the graph making program, and added all the functionality needed to build the graph and modify it, based on the other team members requests and in conjunction with their progress.
+* finished making the graph viewing interface so that the other members can implement the graph in their parts of the work.
+* finished the program's file architecture, and modify it to fit the hosting sites.
+* reworked the graph making program to fit it to github hosting, now it can be viewed directly from github, with the latest version.
 
+## hanna:
+* finished porting the program to angularjs because angular2 doesn't support javascript libraries.
+* finished making the menus file architecture: added the support for multi-language elements and language service.
+* finished making the map elements such as markers and routes, with the functions to connect them to the menus
+* finished the office information json architecture, which will enable the other parts of the program to use it.
 
+## lina 
+// put your results here.
+## mohamed
+// put your results here.
 
 
 # work division in this iteration 
 * lina and mohammed:
+// put what you planned to do here.
 
 * carlos and antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
 
@@ -22,7 +42,13 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 # work progress
-how the work progressed during this iteration
+we encountered some problems, unfortunately it took a lot of extra efforts and time until we solved them.
+* angular 2 doesn't support javascript libraries, meaning it's difficult to use with leaflet: we used angularjs instead.
+* leaflet views the college map as a globe (we found out late), meaning the graphing and routing services wont measure the distances correctly: we had to work around this issue by using a lot of math and working around leaflet library, one example: we had to unproject(unwrap) the real world, unproject the leaflet college map, rotate and scale each axis to make them line up, move the maps until they match, rotate scale and move the map again to restore its coordinates. so that we can measure the distance correctly in the leaflet college map. 
+
+other than that the members worked hard to finish their parts in this iteration.
+
+ 
 
 
      
