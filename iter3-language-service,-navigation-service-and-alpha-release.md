@@ -59,3 +59,12 @@ The next iteration will be the last and in it we will finish the whole project, 
 [Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)  
 [Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
 
+
+# archived results pictures
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter3/pathfinding.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter3/pathfindingmenuupdate1.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter3/pathfindingmenuupdate2.png)
+
+
+
+
