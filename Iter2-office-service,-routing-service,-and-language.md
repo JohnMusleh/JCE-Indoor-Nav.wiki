@@ -16,9 +16,9 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 # work division in this iteration 
 * lina and mohammed:
 
-* carlos and antonio: 
+* carlos and antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
 
-* john: 
+* john: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
 
 
 # work progress
