@@ -49,6 +49,8 @@ we encountered some problems, unfortunately it took a lot of extra efforts and t
 other than that the members worked hard to finish their parts in this iteration.
 
  
+- [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
+
 
 
      
