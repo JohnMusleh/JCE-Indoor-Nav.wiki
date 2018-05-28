@@ -9,10 +9,10 @@ we are planning to do the work in different parallel section in javascript and h
 will work on the language service, which will use the office information json from the previous iteration and display the required information in the right language and in the right place and time.
 
 ### team 2 
-will work on the navigation service, which will use the routing service, graphing service, geolocation service, and map to help the user reach his destination.
+will work on the navigation service, which will use the routing service, graphing service, and map to help the user reach his destination.
 
 ### team 3
-will work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services. 
+work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services. 
 
 
 # the working process
