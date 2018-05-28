@@ -16,16 +16,38 @@ work on the programming Environment which will make it ready to integrate the ot
 
 
 # the working process
-how we are progressing in this iteration.
+it's progressing smoothly compared to the last iteration (we had to do some extra stuff). 
 
 # results
-the results that came out of this iteration.
+## antonio
+* finished the routing service.
+* finished the geo service, made it to take the user's real world location, and translate it to leaflet college coordinates
+* finished the testing program to test the routing service, the waypoints graph, the graphing service, and other services.
 
-# findings
-things we found out during this iteration that are related to the project.
+
+## carlos
+* finished navigation service, which when given the start and destination points, will help the user to his destination.
+* finished the translations and transition between floors(the floor aren't sharing the same center).
+* finished the geo service translations, meaning translating the real world coordinates into leaflet college map coordinates.
+* connected the geo service to the map, and allowed the map to view the user's location and automatically update his location. 
+
+## hanna
+* finished the multi-language menus
+* finished the translation service
+* finished implementing the map into angularjs
+* finished making the application pages
+* finished connecting the map to the services of the other members, geoservice, navigation service... 
+
+## lina
+
+## mohamed
 
 # summery 
-a brief paragraph that is the summery of all the work that went into this iteration from planning to theresults.
+the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
+we have made considerable progress until this point, we hope for the project to continue and finish successfully. 
+
+# Next Iteration Planning
+The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project.
 
 # links:
 [iter2](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Iter2-office-service,-routing-service,-and-language)  
