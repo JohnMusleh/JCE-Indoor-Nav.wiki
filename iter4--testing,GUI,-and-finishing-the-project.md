@@ -12,12 +12,14 @@ to hand the product to the customer
 
 
 
+
+
 # work division in this iteration 
-* lina and mohammed:
+* lina and mohammed: 
 
-* carlos and antonio: 
+* carlos and antonio: finish the graphing, routing, navigating, and geoService components.
 
-* john: 
+* john: finish the menus, connect the map to the other members services, finish the GUI.
 
 
 # work progress
