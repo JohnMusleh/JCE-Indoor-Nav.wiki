@@ -34,16 +34,17 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * finding the closest_way point also by using the Azrieli Map for each office .
 * adding the opening time for each office and service in the JSON file .
 
-## mohamed
-// put your results here.
+## Muhammad
+* Finished collecting all the data and the information of the offices, services, classrooms, and the lecturers that are needed in this project.
+* Finished translating the required data in order to make different objects for different languages.
+
 
 
 # work division in this iteration 
-* lina and mohammed:
-we divided the work between the two of us ,Mohammed Translated all the collected data into English language ,
-and also  made the objects file that he explained above .
-I took the part of making the JSON file and finding the coordination of each service and place in the collage ,
-I also took the part of translating the collected data into Arabic and Hebrew , then i used the Azrieli Map in order to find the closest way point for each place .
+* lina and Muhammad:
+We have divided the work between the two of us, Muhammad did all the translation needed in order to create three objects, an object for each language (English, Hebrew, and Arabic), after collecting all the data and information needed from the college.
+lina took the part of making the JSON file and finding the coordination of each service and place in the collage ,
+lina also took the part of translating the collected data into Arabic and Hebrew , then lina used the Azrieli Map in order to find the closest way point for each place .
 
 * carlos and antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
 
