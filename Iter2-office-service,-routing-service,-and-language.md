@@ -27,13 +27,13 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * finished the office information json architecture, which will enable the other parts of the program to use it.
 
 ## lina 
-*finished translating the collected Data into Arabic and Hebrew language .
-*creating the JSON file 
+* finished translating the collected Data into Arabic and Hebrew language .
+* creating the JSON file 
    finishing the JSON file ,in the file we decided to concert that wee have a one building .
    the building has all the floors each floor has its offices and classes and libraries   .
-*collecting the coordination of each section/office/class by using the map which Antonio and Hanna made .
-*finding the closest_way point also by using the Azrieli Map for each office .
-*adding the opening time for each office and service in the JSON file .
+* collecting the coordination of each section/office/class by using the map which Antonio and Hanna made .
+* finding the closest_way point also by using the Azrieli Map for each office .
+* adding the opening time for each office and service in the JSON file .
 
 ## mohamed
 // put your results here.
