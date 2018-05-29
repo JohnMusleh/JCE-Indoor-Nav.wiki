@@ -35,7 +35,7 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * adding the opening time for each office and service in the JSON file .
 
 ## Muhammad
-* Finished collecting all the data and the information of the offices, services, classrooms, and the lecturers that are needed in this project.
+* Finished collecting all the data and the information of the offices, services, classrooms, and the lecturers that are needed for this project.
 * Finished translating the required data in order to make different objects for different languages.
 
 
