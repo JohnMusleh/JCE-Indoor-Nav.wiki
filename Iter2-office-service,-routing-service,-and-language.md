@@ -41,10 +41,10 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 # work division in this iteration 
 * lina and mohammed:
-we divided the work between the two of us ,Mohammed Translate all the collected data into English language ,
+we divided the work between the two of us ,Mohammed Translated all the collected data into English language ,
 and also  made the objects file that he explained above .
 I took the part of making the JSON file and finding the coordination of each service and place in the collage ,
-I also took the part of translating the collected data into Arabic and Hebrew ,then i used the Azrieli Map in order to find the closest way point for each place .
+I also took the part of translating the collected data into Arabic and Hebrew , then i used the Azrieli Map in order to find the closest way point for each place .
 
 * carlos and antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
 
