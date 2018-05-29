@@ -28,8 +28,7 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 ## lina 
 * finished translating the collected Data into Arabic and Hebrew language .
-* creating the JSON file 
-   finishing the JSON file ,in the file we decided to concert that wee have a one building .
+* creating the JSON file ,in the file we decided to concert that wee have a one building .
    the building has all the floors each floor has its offices and classes and libraries   .
 * collecting the coordination of each section/office/class by using the map which Antonio and Hanna made .
 * finding the closest_way point also by using the Azrieli Map for each office .
