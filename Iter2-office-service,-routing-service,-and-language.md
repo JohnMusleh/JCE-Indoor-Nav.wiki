@@ -35,8 +35,8 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * adding the opening time for each office and service in the JSON file .
 
 ## Muhammad
+* Initiated angular 2 and discovered leafletJS issues with angular 2, reported to hanna and helped with angularJS
 * Finished collecting all the data and the information of the offices, services, classrooms, and the lecturers that are needed for this project.
-* Finished translating the required data in order to make different objects for different languages.
 
 
 
