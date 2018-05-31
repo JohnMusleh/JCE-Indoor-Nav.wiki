@@ -60,7 +60,7 @@ other than that the members worked hard to finish their parts in this iteration.
 
  
 - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
-- [angular js progress](https://azmapstester4.firebaseapp.com/)
+- [angular js progress](https://azsrchtester.firebaseapp.com/)
 
 
      
