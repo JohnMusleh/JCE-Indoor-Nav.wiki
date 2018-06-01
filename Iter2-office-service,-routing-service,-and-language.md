@@ -37,7 +37,8 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 ## Muhammad
 * Initiated angular 2 and discovered leafletJS issues with angular 2, reported to hanna and helped with angularJS
 * Finished collecting all the data and the information of the offices, services, classrooms, and the lecturers that are needed for this project.
-
+* Fixed services in JSON file.
+* Finished adding all the services in the translation file in different languages.
 
 
 # work division in this iteration 
