@@ -42,6 +42,7 @@ it's progressing smoothly compared to the last iteration (we had to do some extr
 
 ## mohamed
 * Finished translating the required data in order to make different objects for different languages
+* Finished the language service that was started in the last iteration in order to display the required information and service.
 
 # summery 
 the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
