@@ -13,9 +13,6 @@ We will split into three teams and do the following:
 
 
 
-# Iteration Progress
-It's progressing smoothly compared to the last iteration (we had to do some extra stuff). 
-
 # Iteration Results
 ## antonio
 * finished the routing service.
@@ -44,6 +41,11 @@ It's progressing smoothly compared to the last iteration (we had to do some extr
 * Finished translating the required data in order to make different objects for different languages
 * Finished the language service that was started in the last iteration in order to display the required information and service.
 
+## Work Progress
+The only issue we encountered in this iteration was the connection between AngularJS and our JS map module, the issue is that language/translation service implemented in AngularJS will not function properly on the independent map module.  
+We had to write and implement our own translation service for the map module.
+- [AngularJS version]
+- [navigation/geo service testing version](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker2.html)
 
 # Work division in this iteration
 ### Mohamed and Lina 
@@ -61,7 +63,7 @@ Work on the programming Environment which will make it ready to integrate the ot
 the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
 we have made considerable progress until this point, we hope for the project to continue and finish successfully. 
 
-- [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker2.html)
+
 
 
 
