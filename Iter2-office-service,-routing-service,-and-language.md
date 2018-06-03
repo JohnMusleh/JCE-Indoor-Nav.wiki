@@ -74,7 +74,7 @@ other than that the members worked hard to finish their parts in this iteration.
 - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
 - [angular js progress](https://azsrchtester.firebaseapp.com/)
 
-# Issues Closed
+# Relevant Issues
 * [convert collected office information to json object](https://github.com/alkerr/JCE-Indoor-Nav/issues/18)
 * [build initial programming Environment in angular](https://github.com/alkerr/JCE-Indoor-Nav/issues/20)
 * [Write languageService component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/13)
