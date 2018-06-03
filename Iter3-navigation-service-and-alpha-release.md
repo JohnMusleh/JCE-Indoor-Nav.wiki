@@ -1,6 +1,9 @@
 # Overview
 In this iteration we will be completing the navigation service and geo service which together will complete all the map features, we will also work on the menu in  angularJS and creating a dynamic page for each destination. we call this iteration alpha release because when this iteration is completed all the product features will be completed what will be left is to connect all of the features together and work on the GUI.
 
+# Iteration Goal
+The goal in this iteration is to finish designing and implementing all the features of our product, after this iteration no more features will be left to implement and therefore all what is left in the next iteration is to connect all the features and create a working and useable GUI.
+
 # Iteration Plan
 We will split into three teams and do the following:
 * Write the navigation service
@@ -8,8 +11,7 @@ We will split into three teams and do the following:
 * Design the menu in AngularJS and allow dynamic pages to be viewed for each destination
 * Complete the translations objects
 
-# Iteration Goal
-The goal in this iteration is to finish designing and implementing all the features of our product, after this iteration no more features will be left to implement and therefore all what is left in the next iteration is to connect all the features and create a working and useable GUI.
+
 
 # Work division in this iteration
 ### Mohamed and Lina 
