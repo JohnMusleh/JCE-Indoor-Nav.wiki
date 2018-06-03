@@ -52,7 +52,7 @@ We will split into three teams and do the following:
 * Finished adding all the services in the translation file in different languages.
 
 
-# Work progress
+## Work progress
 We encountered some problems, unfortunately it took a lot of extra efforts and time until we solved them.
 * angular 2 doesn't support javascript libraries, meaning it's difficult to use with leaflet: we used angularjs instead.
 * leaflet views the college map as a globe (we found out late), meaning the graphing and routing services wont measure the distances correctly: we had to work around this issue by using a lot of math and working around leaflet library, one example: we had to unproject(unwrap) the real world, unproject the leaflet college map, rotate and scale each axis to make them line up, move the maps until they match, rotate scale and move the map again to restore its coordinates. so that we can measure the distance correctly in the leaflet college map. 
