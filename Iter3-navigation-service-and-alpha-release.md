@@ -1,8 +1,12 @@
-# overview
-in this iteration we finish language service, navigation service and alpha release, as planned in the [project board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1).
+# Overview
+In this iteration we will be completing the navigation service and locator service which together will complete all the map features, we will also work on the menu in  angularJS and creating a dynamic page for each destination. we call this iteration alpha release because when this iteration is completed all the product features will be completed what will be left is to connect all of the features together and work on the GUI.
 
-# plan
-we are planning to do the work in different parallel section in javascript and html, and the combining the work and porting it angular.
+# Iteration Plan
+We will split into three teams and do the following:
+* Write the navigation service
+* Write the locator service
+* Design the menu in AngularJS and allow dynamic pages to be viewed for each destination
+* Complete the translations objects
 
 # team division
 ### mohamed and lina 
@@ -34,13 +38,12 @@ it's progressing smoothly compared to the last iteration (we had to do some extr
 ## hanna
 * finished the multi-language menus
 * finished the translation service
-* finished implementing the map into angularjs
-* finished making the application pages
+* finished making the menu dynamic pages
 * finished connecting the map to the services of the other members, geoservice, navigation service... 
 
 ## lina
 * working on the language service, which will use the office information json from the previous iteration .
-* display the required information in the right language .
+* fixing destinations JSON in order to fulfill the dynamic pages feature.
 
 
 ## mohamed
