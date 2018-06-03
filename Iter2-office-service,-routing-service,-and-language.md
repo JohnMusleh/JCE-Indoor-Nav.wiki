@@ -15,15 +15,7 @@ We will split into three teams and do the following:
 * Build translation objects and start adding translations
 
 
-# Work division in this iteration 
-* Lina and Muhammad:
-We have divided the work between the two of us, Muhammad did all the translation needed in order to create three objects, an object for each language (English, Hebrew, and Arabic), after collecting all the data and information needed from the college.
-lina took the part of making the JSON file and finding the coordination of each service and place in the collage ,
-lina also took the part of translating the collected data into Arabic and Hebrew , then lina used the Azrieli Map in order to find the closest way point for each place .
 
-* Carlos and Antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
-
-* John: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
 
 # Iteration results
 ## Carlos:  
@@ -59,6 +51,16 @@ lina also took the part of translating the collected data into Arabic and Hebrew
 * Fixed services in JSON file.
 * Finished adding all the services in the translation file in different languages.
 
+
+# Work division in this iteration 
+* Lina and Muhammad:
+We have divided the work between the two of us, Muhammad did all the translation needed in order to create three objects, an object for each language (English, Hebrew, and Arabic), after collecting all the data and information needed from the college.
+lina took the part of making the JSON file and finding the coordination of each service and place in the collage ,
+lina also took the part of translating the collected data into Arabic and Hebrew , then lina used the Azrieli Map in order to find the closest way point for each place .
+
+* Carlos and Antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
+
+* John: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
 
 # Work progress
 We encountered some problems, unfortunately it took a lot of extra efforts and time until we solved them.
