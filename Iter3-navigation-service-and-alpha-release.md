@@ -10,6 +10,7 @@ We will split into three teams and do the following:
 * Write the locator service
 * Design the menu in AngularJS and allow dynamic pages to be viewed for each destination
 * Complete the translations objects
+* Implement search side nav in the map page
 
 
 
@@ -43,7 +44,8 @@ We will split into three teams and do the following:
 
 ## Work Progress
 The only issue we encountered in this iteration was the connection between AngularJS and our JS map module, the issue is that language/translation service implemented in AngularJS will not function properly on the independent map module.  
-We had to write and implement our own translation service for the map module.
+We had to write and implement our own translation service for the map module.  
+The search implementation feature is moved to iteration 4 as we failed to finish it in this iteration.  
 - [AngularJS version](https://azmenutester.firebaseapp.com)
 - [navigation/geo service testing version](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker2.html)
 
@@ -66,7 +68,7 @@ Work on the programming Environment which will make it ready to integrate the ot
 
 
 # Next Iteration Planning
-The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project which is connecting all the features together, create a working and useable GUI in AngularJS and test our end product
+The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project which is search feature, connecting all the features together, create a working and usable GUI in AngularJS and test our end product
 
 # links:
 [iter2](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Iter2-office-service,-routing-service,-and-language)  
