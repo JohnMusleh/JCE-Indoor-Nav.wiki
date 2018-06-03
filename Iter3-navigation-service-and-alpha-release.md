@@ -58,6 +58,10 @@ Work on the geo service and navigation service, which will use the routing servi
 Work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services, will also work on the menus functionality, meaning getting the implementing the functions that the finished program will use. 
 
 
+# Relevant Issues
+* [create navigation service and connect it to the other components ](https://github.com/alkerr/JCE-Indoor-Nav/issues/28)
+* [Write locator component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/14)
+* [Implement dynamic pages in the menu](https://github.com/alkerr/JCE-Indoor-Nav/issues/29)
 
 
 # Next Iteration Planning
