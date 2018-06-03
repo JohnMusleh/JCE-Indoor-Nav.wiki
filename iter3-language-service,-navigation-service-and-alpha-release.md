@@ -40,7 +40,7 @@ it's progressing smoothly compared to the last iteration (we had to do some extr
 
 ## lina
 * working on the language service, which will use the office information json from the previous iteration .
-* translate and finishing language service order display the required information in the right language .
+* display the required information in the right language .
 
 
 ## mohamed
