@@ -1,5 +1,5 @@
-# introduction 
-in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination, and also working on the language service.
+# Introduction 
+In this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination, and also working on the language service.
 # Overview
 This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.
 
@@ -17,7 +17,7 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 
-# iteration results
+# Iteration results
 ## Carlos:  
 * finished the graph for the college, it now covers the whole campus.
 * finished making the graphing service that converts the graph into a usable form that can be used with the previous iterations services(graphing and distances).
@@ -52,7 +52,7 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 * Finished adding all the services in the translation file in different languages.
 
 
-# work division in this iteration 
+# Work division in this iteration 
 * Lina and Muhammad:
 We have divided the work between the two of us, Muhammad did all the translation needed in order to create three objects, an object for each language (English, Hebrew, and Arabic), after collecting all the data and information needed from the college.
 lina took the part of making the JSON file and finding the coordination of each service and place in the collage ,
@@ -63,12 +63,12 @@ lina also took the part of translating the collected data into Arabic and Hebrew
 * John: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
 
 
-# work progress
-we encountered some problems, unfortunately it took a lot of extra efforts and time until we solved them.
+# Work progress
+We encountered some problems, unfortunately it took a lot of extra efforts and time until we solved them.
 * angular 2 doesn't support javascript libraries, meaning it's difficult to use with leaflet: we used angularjs instead.
 * leaflet views the college map as a globe (we found out late), meaning the graphing and routing services wont measure the distances correctly: we had to work around this issue by using a lot of math and working around leaflet library, one example: we had to unproject(unwrap) the real world, unproject the leaflet college map, rotate and scale each axis to make them line up, move the maps until they match, rotate scale and move the map again to restore its coordinates. so that we can measure the distance correctly in the leaflet college map. 
 
-other than that the members worked hard to finish their parts in this iteration.
+Other than that the members worked hard to finish their parts in this iteration.
 
  
 - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
