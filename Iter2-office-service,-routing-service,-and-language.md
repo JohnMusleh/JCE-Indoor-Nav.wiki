@@ -60,8 +60,8 @@ We encountered some problems, unfortunately it took a lot of extra efforts and t
 Other than that the members worked hard to finish their parts in this iteration.
 
  
-- [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
-- [angular js progress](https://azsrchtester.firebaseapp.com/)
+- [Testing Version](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
+- [AngularJS Version](https://azsrchtester.firebaseapp.com/)
 
 
 # Work division in this iteration 
