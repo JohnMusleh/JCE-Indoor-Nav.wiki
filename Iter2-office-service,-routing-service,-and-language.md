@@ -1,7 +1,16 @@
 # introduction 
 in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination, and also working on the language service.
 # Overview
-This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.  
+This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.
+
+# Iteration Plan
+We will split into three teams and do the following:
+* Convert destination information into JSON file
+* Build programming environment in angular
+* Finish writing the language service and connect it to angular
+* Finish writing the routing service module
+* Build translation objects and start adding translations
+
 
 # Iteration Goals
 Our goal in this iteration is to provide a presentable product that can demonstrate it's functionality, in order to do so we will make a simple GUI that uses the current code to show where has the project reached so far. 
@@ -67,8 +76,10 @@ other than that the members worked hard to finish their parts in this iteration.
 
 # Issues Closed
 * [convert collected office information to json object](https://github.com/alkerr/JCE-Indoor-Nav/issues/18)
+* [build initial programming Environment in angular](https://github.com/alkerr/JCE-Indoor-Nav/issues/20)
 * [Write languageService component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/13)
 * [Write routingService component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/15)
+
 
      
 
