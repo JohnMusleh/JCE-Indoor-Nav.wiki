@@ -13,21 +13,10 @@ We will split into three teams and do the following:
 
 
 
-# Work division in this iteration
-### Mohamed and Lina 
-Work on the language service, which will use the office information json from the previous iteration and display the required information in the right language and in the right place and time, will complete the translation objects.
-
-### Carlos and Antonio
-Work on the geo service and navigation service, which will use the routing service, graphing service, and map to help the user reach his destination.
-
-### John
-Work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services, will also work on the menus functionality, meaning getting the implementing the functions that the finished program will use. 
-
-
 # Iteration Progress
 It's progressing smoothly compared to the last iteration (we had to do some extra stuff). 
 
-# results
+# Iteration Results
 ## antonio
 * finished the routing service.
 * finished the geo service, made it to take the user's real world location, and translate it to leaflet college coordinates
@@ -54,6 +43,19 @@ It's progressing smoothly compared to the last iteration (we had to do some extr
 ## mohamed
 * Finished translating the required data in order to make different objects for different languages
 * Finished the language service that was started in the last iteration in order to display the required information and service.
+
+
+# Work division in this iteration
+### Mohamed and Lina 
+Work on the language service, which will use the office information json from the previous iteration and display the required information in the right language and in the right place and time, will complete the translation objects.
+
+### Carlos and Antonio
+Work on the geo service and navigation service, which will use the routing service, graphing service, and map to help the user reach his destination.
+
+### John
+Work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services, will also work on the menus functionality, meaning getting the implementing the functions that the finished program will use. 
+
+
 
 # summery 
 the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
