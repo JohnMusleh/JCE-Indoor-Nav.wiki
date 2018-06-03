@@ -44,7 +44,7 @@ We will split into three teams and do the following:
 ## Work Progress
 The only issue we encountered in this iteration was the connection between AngularJS and our JS map module, the issue is that language/translation service implemented in AngularJS will not function properly on the independent map module.  
 We had to write and implement our own translation service for the map module.
-- [AngularJS version]
+- [AngularJS version](https://azmenutester.firebaseapp.com)
 - [navigation/geo service testing version](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker2.html)
 
 # Work division in this iteration
