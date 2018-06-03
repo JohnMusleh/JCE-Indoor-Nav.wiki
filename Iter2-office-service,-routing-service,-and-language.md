@@ -1,5 +1,5 @@
 # introduction 
-in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination
+in this iteration we will work on compiling office data, and coverting it to json object that can be used for the program. at the same time we will be working on the routing service, which will be responsible for choosing a suitable route for the user, based on his location and destination, and also working on the language service.
 # Overview
 This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.  
 
@@ -9,24 +9,24 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 # iteration results
-## carlos:  
+## Carlos:  
 * finished the graph for the college, it now covers the whole campus.
 * finished making the graphing service that converts the graph into a usable form that can be used with the previous iterations services(graphing and distances).
 * finished applying all the correct distances in the graph so that it properly connects the college in the real world to the graph
 * finished making the graph making interface that is used in the graph making program 
-## antonio:
+## Antonio:
 * finished making the graph making program, and added all the functionality needed to build the graph and modify it, based on the other team members requests and in conjunction with their progress.
 * finished making the graph viewing interface so that the other members can implement the graph in their parts of the work.
 * finished the program's file architecture, and modify it to fit the hosting sites.
 * reworked the graph making program to fit it to github hosting, now it can be viewed directly from github, with the latest version.
 
-## hanna:
+## John:
 * finished porting the program to angularjs because angular2 doesn't support javascript libraries.
 * finished making the menus file architecture: added the support for multi-language elements and language service.
 * finished making the map elements such as markers and routes, with the functions to connect them to the menus
 * finished the office information json architecture, which will enable the other parts of the program to use it.
 
-## lina 
+## Lina 
 * finished translating the collected Data into Arabic and Hebrew language .
 * creating the JSON file ,in the file we decided to concert that wee have a one building .
    the building has all the floors each floor has its offices and classes and libraries   .
@@ -44,14 +44,14 @@ Our goal in this iteration is to provide a presentable product that can demonstr
 
 
 # work division in this iteration 
-* lina and Muhammad:
+* Lina and Muhammad:
 We have divided the work between the two of us, Muhammad did all the translation needed in order to create three objects, an object for each language (English, Hebrew, and Arabic), after collecting all the data and information needed from the college.
 lina took the part of making the JSON file and finding the coordination of each service and place in the collage ,
 lina also took the part of translating the collected data into Arabic and Hebrew , then lina used the Azrieli Map in order to find the closest way point for each place .
 
-* carlos and antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
+* Carlos and Antonio: making the graph that represents the college for navigation, connecting the new graph and formatting it to work with the graph service that gets the paths and translates the json object into the real world, start working on the routing service which will connect the user to this service so that he can use it.
 
-* john: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
+* John: porting the project to angularjs and working on the translation service, start working on the multi language menus and create a suitable environment for the next iterations to start from.
 
 
 # work progress
@@ -65,6 +65,10 @@ other than that the members worked hard to finish their parts in this iteration.
 - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
 - [angular js progress](https://azsrchtester.firebaseapp.com/)
 
+# Issues Closed
+* [convert collected office information to json object](https://github.com/alkerr/JCE-Indoor-Nav/issues/18)
+* [Write languageService component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/13)
+* [Write routingService component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/15)
 
      
 
