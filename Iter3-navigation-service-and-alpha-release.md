@@ -59,16 +59,9 @@ Work on the programming Environment which will make it ready to integrate the ot
 
 
 
-# summery 
-the work progressed smoothly, thanks to close following of the kanban board and thanks to the extra work that has been put in the previous iteration to finish it and not to carry the work into this iteration.
-we have made considerable progress until this point, we hope for the project to continue and finish successfully. 
-
-
-
-
 
 # Next Iteration Planning
-The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project.
+The next iteration will be the last and in it we will finish the whole project, and so it will include all that is left to do in the project which is connecting all the features together, create a working and useable GUI in AngularJS and test our end product
 
 # links:
 [iter2](https://github.com/alkerr/JCE-Indoor-Nav/wiki/Iter2-office-service,-routing-service,-and-language)  
