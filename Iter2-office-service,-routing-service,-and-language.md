@@ -32,7 +32,8 @@ Our goal in this iteration is to provide a presentable product that can demonstr
    the building has all the floors each floor has its offices and classes and libraries   .
 * collecting the coordination of each section/office/class by using the Azrieli Map - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
  .
-* finding the closest_way point also by using the Azrieli Map for each office .
+* finding the closest_way point also by using the Azrieli Map - [testing verion](https://htmlpreview.github.io/?https://github.com/alkerr/JCE-Indoor-Nav/blob/master/src/azrielimap_viewer_maker.html)
+ for each office .
 * adding the opening time for each office and service in the JSON file .
 
 ## Muhammad
