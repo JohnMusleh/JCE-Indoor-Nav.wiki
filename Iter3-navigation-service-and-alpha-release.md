@@ -15,30 +15,30 @@ We will split into three teams and do the following:
 
 
 # Iteration Results
-## antonio
+## Antonio
 * finished the routing service.
 * finished the geo service, made it to take the user's real world location, and translate it to leaflet college coordinates
 * finished the testing program to test the routing service, the waypoints graph, the graphing service, and other services.
 
 
-## carlos
+## Carlos
 * finished navigation service, which when given the start and destination points, will help the user to his destination.
 * finished the translations and transition between floors(the floor aren't sharing the same center).
 * finished the geo service translations, meaning translating the real world coordinates into leaflet college map coordinates.
 * connected the geo service to the map, and allowed the map to view the user's location and automatically update his location. 
 
-## hanna
+## John
 * finished the multi-language menus
 * finished the translation service
 * finished making the menu dynamic pages
 * finished connecting the map to the services of the other members, geoservice, navigation service... 
 
-## lina
+## Lina
 * working on the language service, which will use the office information json from the previous iteration .
 * fixing destinations JSON in order to fulfill the dynamic pages feature.
 
 
-## mohamed
+## Mohamed
 * Finished translating the required data in order to make different objects for different languages
 * Finished the language service that was started in the last iteration in order to display the required information and service.
 
