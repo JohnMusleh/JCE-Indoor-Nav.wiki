@@ -61,6 +61,7 @@ Work on the programming Environment which will make it ready to integrate the ot
 # Relevant Issues
 * [create navigation service and connect it to the other components ](https://github.com/alkerr/JCE-Indoor-Nav/issues/28)
 * [Write locator component and connect it to map](https://github.com/alkerr/JCE-Indoor-Nav/issues/14)
+* [create office information menu interface](https://github.com/alkerr/JCE-Indoor-Nav/issues/23)
 * [Implement dynamic pages in the menu](https://github.com/alkerr/JCE-Indoor-Nav/issues/29)
 
 
