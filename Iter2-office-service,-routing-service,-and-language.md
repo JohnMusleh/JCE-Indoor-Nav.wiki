@@ -3,6 +3,9 @@ In this iteration we will work on compiling office data, and coverting it to jso
 # Overview
 This document summarizes this iteration, it is about getting something that is partly usable to use it as reference to how have we progressed in the project until now, we will follow the kanban board, we also begin to plan for the next iteration.
 
+# Iteration Goals
+Our goal in this iteration is to provide a presentable product that can demonstrate it's functionality, in order to do so we will make a simple GUI that uses the current code to show where has the project reached so far. 
+
 # Iteration Plan
 We will split into three teams and do the following:
 * Convert destination information into JSON file
@@ -10,12 +13,6 @@ We will split into three teams and do the following:
 * Finish writing the language service and connect it to angular
 * Finish writing the routing service module
 * Build translation objects and start adding translations
-
-
-# Iteration Goals
-Our goal in this iteration is to provide a presentable product that can demonstrate it's functionality, in order to do so we will make a simple GUI that uses the current code to show where has the project reached so far. 
-
-
 
 # Iteration results
 ## Carlos:  
