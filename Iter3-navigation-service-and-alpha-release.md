@@ -1,5 +1,5 @@
 # Overview
-In this iteration we will be completing the navigation service and locator service which together will complete all the map features, we will also work on the menu in  angularJS and creating a dynamic page for each destination. we call this iteration alpha release because when this iteration is completed all the product features will be completed what will be left is to connect all of the features together and work on the GUI.
+In this iteration we will be completing the navigation service and geo service which together will complete all the map features, we will also work on the menu in  angularJS and creating a dynamic page for each destination. we call this iteration alpha release because when this iteration is completed all the product features will be completed what will be left is to connect all of the features together and work on the GUI.
 
 # Iteration Plan
 We will split into three teams and do the following:
@@ -8,19 +8,22 @@ We will split into three teams and do the following:
 * Design the menu in AngularJS and allow dynamic pages to be viewed for each destination
 * Complete the translations objects
 
-# team division
-### mohamed and lina 
-will work on the language service, which will use the office information json from the previous iteration and display the required information in the right language and in the right place and time.
+# Iteration Goal
+The goal in this iteration is to finish designing and implementing all the features of our product, after this iteration no more features will be left to implement and therefore all what is left in the next iteration is to connect all the features and create a working and useable GUI.
 
-### carlos and antonio
-will work on the geo service and navigation service, which will use the routing service, graphing service, and map to help the user reach his destination.
+# Work division in this iteration
+### Mohamed and Lina 
+Work on the language service, which will use the office information json from the previous iteration and display the required information in the right language and in the right place and time, will complete the translation objects.
 
-### team 3
-work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services, will also work on the menus functionality, meaning getting the implementing the functions that the finished program will use. 
+### Carlos and Antonio
+Work on the geo service and navigation service, which will use the routing service, graphing service, and map to help the user reach his destination.
+
+### John
+Work on the programming Environment which will make it ready to integrate the other teams work and suitable for integrating the GUI and connecting it to the other services, will also work on the menus functionality, meaning getting the implementing the functions that the finished program will use. 
 
 
-# the working process
-it's progressing smoothly compared to the last iteration (we had to do some extra stuff). 
+# Iteration Progress
+It's progressing smoothly compared to the last iteration (we had to do some extra stuff). 
 
 # results
 ## antonio
