@@ -39,6 +39,12 @@ This service knows all the available paths, and if we pass a starting point and 
 
 * Team 3: Create the college map using photoshop to remove sensitive information and modified the map for our purpose, build the tile maps, tested the tile maps using javascript, and built the tile map prototype.
 
+# Relevant Issues
+* [start using leaflet js](https://github.com/alkerr/JCE-Indoor-Nav/issues/21)
+* [Create tiled map for each floor.](https://github.com/alkerr/JCE-Indoor-Nav/issues/11)
+* [Collect destinations information for each floor ](https://github.com/alkerr/JCE-Indoor-Nav/issues/12)
+* [decide json objects internal format for the routing service](https://github.com/alkerr/JCE-Indoor-Nav/issues/19)
+
 # Next Iteration Planning
 The next iteration we will be completing the office information service, compile the destination information that we collected in this iteration and add it to the maps that we created, initialize angular project and start adding javascript modules to angular, we will also be working on the routing service that will manage the back-end of the navigation part.
 # links:
