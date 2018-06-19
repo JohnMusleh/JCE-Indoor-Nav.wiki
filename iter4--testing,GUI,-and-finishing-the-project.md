@@ -38,9 +38,8 @@ During the meeting we were asked to change some features, mostly the menu featur
 how the work progressed during this iteration
 
 
-     
-
-
+# Relevant Issues
+* [implement search feature](https://github.com/alkerr/JCE-Indoor-Nav/issues/32)
 
 # Links:
 [SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)  
