@@ -8,7 +8,7 @@ This document summarizes this iteration, it is about finishing the project.
 The goal of this iteration is to deliver our final version of the product after testing it in order to insure that we deliver a working and usable product that is free from bugs.
 
 # Iteration Plan
-In this iteration we will:
+In this iteration:
 * We will test the product using real users.
 * We will meet with our client to show them the final product, and to get their comments on the product.
 
