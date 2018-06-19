@@ -2,11 +2,18 @@
 This is the final iteration. In this iteration we will complete all the features that are left from the previous iteration, such as the search and the menu features, we will be connecting all the features together, and finally creating a working and usable GUI in AngularJS and testing our final product.
 
 # Overview
-This document summarizes this iteration, it is about finishing the project
+This document summarizes this iteration, it is about finishing the project. 
 
 # Iteration Goals
-to hand the product to the customer
+The goal of this iteration is to deliver our final version of the product after testing it in order to insure that we deliver a working and usable product that is free from bugs.
 
+# Iteration Plan
+In this iteration we will:
+*We will test the product using real users.
+*We will meet with our client to show them the final product, and to get their comments on the product.
+
+# After the meeting with the client:
+During the meeting we were asked to change some features, mostly the menu feature. In a minimal time, we were able to change for what was required.
 
 # iteration results
 
