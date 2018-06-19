@@ -9,10 +9,11 @@ The goal of this iteration is to deliver our final version of the product after 
 
 # Iteration Plan
 In this iteration:
-* We will test the product using real users.
-* We will meet with our client to show them the final product, and to get their comments on the product.
+* Finish search engine.
+* Connect all the components to AngularJS.
+* Test the product.
 
-# After the meeting with the client:
+# Meeting with the client:
 During the meeting we were asked to change some features, mostly the menu feature. The client have also asked us to fix some information that was changed after we have collected the information about the staff. In a minimal time, we were able to fix what was required.
 
 # Testing
