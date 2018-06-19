@@ -19,22 +19,22 @@ During the meeting we were asked to change some features, mostly the menu featur
 # Testing
 
 
-# iteration results
+# Iteration Results
 
 
 
 
 
 
-# work division in this iteration 
+# Work division in this iteration 
 * Lina and Mohammed: cooperated with John in order to complete the menu and the search features, fixed the Json file in order to fulfill the requirements from the final meeting with the client.   
 
-* carlos and antonio: finish the graphing, routing, navigating, and geoService components.
+* Carlos and Antonio: finish the graphing, routing, navigating, and geoService components.
 
-* john: finish the menus, connect the map to the other members services, finish the GUI.
+* John: finish the menus, connect the map to the other members services, finish the GUI.
 
 
-# work progress
+# Work Progress
 how the work progressed during this iteration
 
 
@@ -42,7 +42,7 @@ how the work progressed during this iteration
 
 
 
-# links:
+# Links:
 [SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)  
 [SDS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SDS)  
 [User Manual](https://github.com/alkerr/JCE-Indoor-Nav/wiki/User-Manual)  
@@ -50,7 +50,7 @@ how the work progressed during this iteration
 [Project Board](https://github.com/alkerr/JCE-Indoor-Nav/projects/1)  
 [Issues](https://github.com/alkerr/JCE-Indoor-Nav/issues)
 
-# archived results pictures
+# Archived Results Pictures
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter4/geoservice.jpg)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenudown.png)
 ![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuup.png)
