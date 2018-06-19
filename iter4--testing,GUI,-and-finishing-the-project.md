@@ -9,8 +9,8 @@ The goal of this iteration is to deliver our final version of the product after 
 
 # Iteration Plan
 In this iteration we will:
-*We will test the product using real users.
-*We will meet with our client to show them the final product, and to get their comments on the product.
+* We will test the product using real users.
+* We will meet with our client to show them the final product, and to get their comments on the product.
 
 # After the meeting with the client:
 During the meeting we were asked to change some features, mostly the menu feature. In a minimal time, we were able to change for what was required.
