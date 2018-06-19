@@ -13,7 +13,7 @@ In this iteration:
 * We will meet with our client to show them the final product, and to get their comments on the product.
 
 # After the meeting with the client:
-During the meeting we were asked to change some features, mostly the menu feature. In a minimal time, we were able to change for what was required.
+During the meeting we were asked to change some features, mostly the menu feature. The client have also asked us to fix some information that was changed after we have collected the information about the staff. In a minimal time, we were able to fix what was required.
 
 # iteration results
 
@@ -23,7 +23,7 @@ During the meeting we were asked to change some features, mostly the menu featur
 
 
 # work division in this iteration 
-* lina and mohammed: 
+* Lina and Mohammed: cooperated with John in order to complete the menu and the search features, fixed the Json file in order to fulfill the requirements from the final meeting with the client.   
 
 * carlos and antonio: finish the graphing, routing, navigating, and geoService components.
 
