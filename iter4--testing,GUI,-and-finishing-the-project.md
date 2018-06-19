@@ -1,5 +1,6 @@
-# introduction 
-in this iteration we will work on 
+# Introduction 
+This is the final iteration. In this iteration we will complete all the features that are left from the previous iteration, such as the search and the menu features, we will be connecting all the features together, and finally creating a working and usable GUI in AngularJS and testing our final product.
+
 # Overview
 This document summarizes this iteration, it is about finishing the project
 
