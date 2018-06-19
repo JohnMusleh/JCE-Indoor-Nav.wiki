@@ -20,6 +20,22 @@ During the meeting we were asked to change some features, mostly the menu featur
 
 
 # Iteration Results
+## Muhammad
+* Cooperated with John in order to finish the search engine.
+* Fixed the Json file.
+
+## Lina
+* Cooperated with John in order to finish the menu feature.
+* Worked on fixing the translation file and the json file in order to fix the information that the client required our group to fix.
+
+## John
+* Finished the menu feature.
+* Connected the map to all the other services.
+* Finished the GUI.
+
+## Carlos
+
+## Antonio
 
 
 
@@ -27,7 +43,7 @@ During the meeting we were asked to change some features, mostly the menu featur
 
 
 # Work division in this iteration 
-* Lina and Mohammed: cooperated with John in order to complete the menu and the search features, fixed the Json file in order to fulfill the requirements from the final meeting with the client.   
+* Lina and Muhammad: cooperated with John in order to complete the menu and the search features, fixed the Json file in order to fulfill the requirements from the final meeting with the client.   
 
 * Carlos and Antonio: finish the graphing, routing, navigating, and geoService components.
 
