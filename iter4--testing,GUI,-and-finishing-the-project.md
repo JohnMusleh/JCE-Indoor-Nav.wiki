@@ -40,6 +40,7 @@ how the work progressed during this iteration
 
 # Relevant Issues
 * [implement search feature](https://github.com/alkerr/JCE-Indoor-Nav/issues/32)
+* [create the user interaction layer and add it to the map](https://github.com/alkerr/JCE-Indoor-Nav/issues/27)
 
 # Links:
 [SRS](https://github.com/alkerr/JCE-Indoor-Nav/wiki/SRS)  
