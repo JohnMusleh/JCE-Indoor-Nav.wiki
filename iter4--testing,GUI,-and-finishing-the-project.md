@@ -47,7 +47,7 @@ During the meeting we were asked to change some features, mostly the menu featur
 
 * Carlos and Antonio: finish the graphing, routing, navigating, and geoService components.
 
-* John: finish the menus, connect the map to the other members services, finish the GUI.
+* John: finish the menu, connect the map to the other members services, finish the GUI.
 
 
 # Work Progress
