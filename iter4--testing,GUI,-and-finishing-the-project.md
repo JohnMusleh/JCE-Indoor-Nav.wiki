@@ -33,9 +33,9 @@ During the meeting we were asked to change some features, mostly the menu featur
 * Connected the map to all the other services.
 * Finished the GUI.
 
-## Carlos
-
-## Antonio
+## Carlos and Antonio
+* finished the graphing service
+* finished and connected the routing, navigating, and geoService components.
 
 
 
