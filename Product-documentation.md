@@ -3,6 +3,9 @@ The product is a navigation and information application for the Azrieli College 
 
 ## Usage
 The product is targeted at new college students.However, it is designed to be used by any visitor.
+to use the product simply open the program link https://azrieli-maps.firebaseapp.com/ 
+after that just choose the appropriate function that you want.
+
 
 ## Features
 The main feature for the program is the navigation to the required office. 
