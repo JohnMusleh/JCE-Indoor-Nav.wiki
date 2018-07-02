@@ -16,8 +16,6 @@ In this iteration:
 # Meeting with the client:
 During the meeting we were asked to change some features, mostly the menu feature. The client have also asked us to fix some information that was changed after we have collected the information about the staff. In a minimal time, we were able to fix what was required.
 
-# Testing
-
 
 # Iteration Results
 ## Muhammad
