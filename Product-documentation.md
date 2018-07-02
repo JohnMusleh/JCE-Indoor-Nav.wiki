@@ -5,7 +5,7 @@ The product is a navigation and information application for the Azrieli College 
 The product is targeted at new college students.However, it is designed to be used by any visitor.
 to use the product simply open the program link https://azrieli-maps.firebaseapp.com/ 
 after that just choose the appropriate function that you want.
-![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter4/geoservice.jpg)
+
 
 
 ## Features
@@ -33,3 +33,14 @@ to make a different version, simply commit the program to a different branch, an
 
 ## bug report
 if you've seen a bug please add an issue and project card on the project board describing the bug and when and where you Encounter it, and include the conditions that led to it, so that it can be replicated in order to know how to fix it, and if possible attach a screen shot of the bug.
+
+## pictures
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter4/geoservice.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenudown.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuup.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/graphmakermenuupdate1.png)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/nodedelete.jpg)
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter2/nodedeleted.jpg)
+
+
+
