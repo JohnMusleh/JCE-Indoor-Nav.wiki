@@ -5,6 +5,7 @@ The product is a navigation and information application for the Azrieli College 
 The product is targeted at new college students.However, it is designed to be used by any visitor.
 to use the product simply open the program link https://azrieli-maps.firebaseapp.com/ 
 after that just choose the appropriate function that you want.
+![Alt text](https://github.com/alkerr/JCE-Indoor-Nav/blob/master/data/iter4/geoservice.jpg)
 
 
 ## Features
